@@ -1,0 +1,7107 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-29T22:49:04Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/21020482",
+      "properties": {
+        "@id": "relation/21020482",
+        "leisure": "sports_centre",
+        "name": "Le Domaine des Îles",
+        "type": "multipolygon",
+        "website": "https://les-iles.bourgeoisie-de-sion.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3282259,
+          46.2126074
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/210582799",
+      "properties": {
+        "@id": "way/210582799",
+        "covered": "no",
+        "lanes": "8",
+        "leisure": "swimming_pool",
+        "length": "50",
+        "sport": "swimming",
+        "swimming_pool": "outdoor",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3552615,
+          46.2254997
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/210582800",
+      "properties": {
+        "@id": "way/210582800",
+        "building": "yes",
+        "covered": "yes",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "name": "Piscine olympique couverte de l'Ancien Stand",
+        "sport": "swimming",
+        "website": "https://www.sion.ch/particuliers/vieprivee/sports-loisirs/piscine-olympique-ancien-stand.xhtml",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3500305,
+          46.2274231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/210582801",
+      "properties": {
+        "@id": "way/210582801",
+        "covered": "no",
+        "leisure": "swimming_pool",
+        "sport": "swimming",
+        "swimming_pool": "outdoor",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3555171,
+          46.2256659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/220511177",
+      "properties": {
+        "@id": "way/220511177",
+        "access": "yes",
+        "leisure": "swimming_pool",
+        "sport": "swimming",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3581028,
+          46.2395233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/224268907",
+      "properties": {
+        "@id": "way/224268907",
+        "amenity": "arts_centre",
+        "email": "info@polemusique.ch",
+        "name": "Pôle Musique",
+        "operator": "Association Pôle Musique Sion",
+        "operator:type": "association",
+        "website": "https://www.polemusique.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3592787,
+          46.2406986
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/224276384",
+      "properties": {
+        "@id": "way/224276384",
+        "leisure": "sports_centre",
+        "name": "Centre sportif de l'Ancien Stand",
+        "sport": "soccer;basketball;multi;athletics;beachvolleyball",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3523255,
+          46.2274244
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232200839",
+      "properties": {
+        "@id": "way/232200839",
+        "leisure": "swimming_pool",
+        "sport": "swimming",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3142175,
+          46.2113641
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232620930",
+      "properties": {
+        "@id": "way/232620930",
+        "addr:city": "Sion",
+        "addr:housenumber": "22",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Vieux-Collège",
+        "amenity": "theatre",
+        "building": "yes",
+        "name": "le Spot → Valère",
+        "operator": "le Spot, Sion",
+        "phone": "+41 27 322 30 30",
+        "website": "https://www.spot-sion.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3621992,
+          46.2337758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232812335",
+      "properties": {
+        "@id": "way/232812335",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "sport": "swimming",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3155411,
+          46.207634
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232812338",
+      "properties": {
+        "@id": "way/232812338",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.317976,
+          46.2082156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232812348",
+      "properties": {
+        "@id": "way/232812348",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "sport": "swimming",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3179996,
+          46.207621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/233167881",
+      "properties": {
+        "@id": "way/233167881",
+        "addr:city": "Sion",
+        "addr:housenumber": "9",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Vieux-Collège",
+        "amenity": "theatre",
+        "building": "yes",
+        "building:levels": "3",
+        "name": "le Spot → Petithéâtre",
+        "operator": "le Spot, Sion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3616474,
+          46.2335824
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/234191190",
+      "properties": {
+        "@id": "way/234191190",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Chemin du Lac de Montorge",
+        "building": "yes",
+        "fee": "no",
+        "name": "Maison de la nature Montorge",
+        "tourism": "museum",
+        "website": "https://www.maisondelanature.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.338935,
+          46.2331076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236871190",
+      "properties": {
+        "@id": "way/236871190",
+        "building": "yes",
+        "leisure": "sports_centre",
+        "name": "Halle Barbara",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.379452,
+          46.2263688
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/237890943",
+      "properties": {
+        "@id": "way/237890943",
+        "leisure": "swimming_pool",
+        "operator": "Camping Sedunum",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3132722,
+          46.2108658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/237890944",
+      "properties": {
+        "@id": "way/237890944",
+        "leisure": "swimming_pool",
+        "operator": "Camping Sedunum",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3132588,
+          46.2107888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246163395",
+      "properties": {
+        "@id": "way/246163395",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3443784,
+          46.2305468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246163412",
+      "properties": {
+        "@id": "way/246163412",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.345395,
+          46.2308721
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246163415",
+      "properties": {
+        "@id": "way/246163415",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3465943,
+          46.2310685
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246163441",
+      "properties": {
+        "@id": "way/246163441",
+        "building": "yes",
+        "leisure": "sports_centre",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3527559,
+          46.2315315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246316663",
+      "properties": {
+        "@id": "way/246316663",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3418249,
+          46.2337383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246316680",
+      "properties": {
+        "@id": "way/246316680",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3391712,
+          46.2346103
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/278060275",
+      "properties": {
+        "@id": "way/278060275",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "pizza",
+        "name": "La Belle Ombre",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4015214,
+          46.229039
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027079",
+      "properties": {
+        "@id": "way/284027079",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3560669,
+          46.2256809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293302242",
+      "properties": {
+        "@id": "way/293302242",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3476543,
+          46.2322969
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293302243",
+      "properties": {
+        "@id": "way/293302243",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3478446,
+          46.2325725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293302245",
+      "properties": {
+        "@id": "way/293302245",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.348723,
+          46.2327573
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293302250",
+      "properties": {
+        "@id": "way/293302250",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3497446,
+          46.2329491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293306796",
+      "properties": {
+        "@id": "way/293306796",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3626853,
+          46.2177418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293561570",
+      "properties": {
+        "@id": "way/293561570",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3313565,
+          46.2345392
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293561571",
+      "properties": {
+        "@id": "way/293561571",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.331672,
+          46.234853
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293561572",
+      "properties": {
+        "@id": "way/293561572",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3318401,
+          46.2348508
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293561590",
+      "properties": {
+        "@id": "way/293561590",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.32993,
+          46.2342503
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293561615",
+      "properties": {
+        "@id": "way/293561615",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3176888,
+          46.2322843
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293563180",
+      "properties": {
+        "@id": "way/293563180",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3404065,
+          46.2327338
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293566796",
+      "properties": {
+        "@id": "way/293566796",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3382072,
+          46.2264814
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569112",
+      "properties": {
+        "@id": "way/293569112",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3527774,
+          46.2360319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569113",
+      "properties": {
+        "@id": "way/293569113",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3530107,
+          46.2360915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569118",
+      "properties": {
+        "@id": "way/293569118",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3547685,
+          46.2363156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569138",
+      "properties": {
+        "@id": "way/293569138",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3520002,
+          46.235225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569148",
+      "properties": {
+        "@id": "way/293569148",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3533696,
+          46.2368958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569153",
+      "properties": {
+        "@id": "way/293569153",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3523758,
+          46.2369173
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293569157",
+      "properties": {
+        "@id": "way/293569157",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3532743,
+          46.2374875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293570765",
+      "properties": {
+        "@id": "way/293570765",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3480689,
+          46.232659
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/293572089",
+      "properties": {
+        "@id": "way/293572089",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3498826,
+          46.2340205
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314267828",
+      "properties": {
+        "@id": "way/314267828",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3253457,
+          46.2226085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/315347160",
+      "properties": {
+        "@id": "way/315347160",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3158641,
+          46.2237736
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318709315",
+      "properties": {
+        "@id": "way/318709315",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4067476,
+          46.2318178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318711623",
+      "properties": {
+        "@id": "way/318711623",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4030498,
+          46.2329624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318715334",
+      "properties": {
+        "@id": "way/318715334",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4020975,
+          46.2327425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318723562",
+      "properties": {
+        "@id": "way/318723562",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3980086,
+          46.2315297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/318725489",
+      "properties": {
+        "@id": "way/318725489",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3965546,
+          46.2317072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319448221",
+      "properties": {
+        "@id": "way/319448221",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3566189,
+          46.2388777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/319454523",
+      "properties": {
+        "@id": "way/319454523",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3456199,
+          46.2374185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/320388066",
+      "properties": {
+        "@id": "way/320388066",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3472281,
+          46.2339623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/352793836",
+      "properties": {
+        "@id": "way/352793836",
+        "amenity": "restaurant",
+        "building": "yes",
+        "cuisine": "Raclette",
+        "name": "Relais des Reines",
+        "phone": "+41 27 203 71 60",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3983547,
+          46.223587
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/375111340",
+      "properties": {
+        "@id": "way/375111340",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3635701,
+          46.2384324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/410437505",
+      "properties": {
+        "@id": "node/410437505",
+        "addr:housenumber": "7",
+        "addr:street": "Place de la Gare",
+        "check_date:opening_hours": "2024-09-29",
+        "indoor_seating": "yes",
+        "name": "Le Panetier",
+        "opening_hours": "Mo-Su 05:30-20:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 52 20",
+        "shop": "bakery",
+        "website": "https://lepanetier.ch/panetier-sion/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3585307,
+          46.2273765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/410437506",
+      "properties": {
+        "@id": "node/410437506",
+        "addr:housenumber": "2",
+        "addr:postcode": "1950",
+        "addr:street": "Place de la Gare",
+        "check_date:opening_hours": "2024-09-29",
+        "indoor_seating": "no",
+        "name": "Zenhäusern",
+        "opening_hours": "Mo-Su 05:00-19:00",
+        "outdoor_seating": "no",
+        "phone": "+41275525211",
+        "shop": "bakery",
+        "takeaway": "only",
+        "website": "https://www.chezzen.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3589287,
+          46.2277612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/425955121",
+      "properties": {
+        "@id": "way/425955121",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4072135,
+          46.2498761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/457952313",
+      "properties": {
+        "@id": "node/457952313",
+        "addr:housenumber": "28",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "cafe",
+        "name": "Nouvelle époque",
+        "phone": "+41273227977"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3582104,
+          46.2306984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/524227686",
+      "properties": {
+        "@id": "way/524227686",
+        "covered": "no",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "name": "Piscine de la Blancherie",
+        "sport": "swimming",
+        "website": "https://www.sion.ch/particuliers/vieprivee/sports-loisirs/piscine-olympique-blancherie.xhtml",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3556315,
+          46.225322
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543770309",
+      "properties": {
+        "@id": "way/543770309",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3994998,
+          46.2299211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543770310",
+      "properties": {
+        "@id": "way/543770310",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3994028,
+          46.2297808
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/543770311",
+      "properties": {
+        "@id": "way/543770311",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4024063,
+          46.2320699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/545555873",
+      "properties": {
+        "@id": "way/545555873",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4001015,
+          46.2284483
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/545557016",
+      "properties": {
+        "@id": "way/545557016",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4011217,
+          46.2266076
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589547195",
+      "properties": {
+        "@id": "way/589547195",
+        "amenity": "cafe",
+        "building": "yes",
+        "name": "Buvette de la Plage",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3750642,
+          46.2303033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/612800466",
+      "properties": {
+        "@id": "node/612800466",
+        "amenity": "cinema",
+        "check_date": "2025-02-27",
+        "name": "Lux",
+        "website": "https://cinesion.ch/",
+        "wikidata": "Q47354332"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3611214,
+          46.2308149
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/612800467",
+      "properties": {
+        "@id": "node/612800467",
+        "amenity": "cinema",
+        "name": "Cèdres",
+        "website": "https://cinesion.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.360835,
+          46.2305033
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/686472296",
+      "properties": {
+        "@id": "way/686472296",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3816951,
+          46.2320967
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/687841373",
+      "properties": {
+        "@id": "way/687841373",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3623472,
+          46.2392886
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/690710298",
+      "properties": {
+        "@id": "way/690710298",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3988021,
+          46.2296126
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/690894374",
+      "properties": {
+        "@id": "way/690894374",
+        "leisure": "sports_centre",
+        "name": "Centre sportif des Glareys",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3947649,
+          46.2349301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/691532288",
+      "properties": {
+        "@id": "way/691532288",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3065535,
+          46.2193942
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692065022",
+      "properties": {
+        "@id": "way/692065022",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3146523,
+          46.2243408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692069352",
+      "properties": {
+        "@id": "way/692069352",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "source": "Bing 2014",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3146146,
+          46.2325263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692199814",
+      "properties": {
+        "@id": "way/692199814",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "name": "Centre de sports et loisirs des Iles",
+        "website": "https://www.loisiles.ch/wordpress/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3222107,
+          46.2136697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692199867",
+      "properties": {
+        "@id": "way/692199867",
+        "leisure": "sports_centre",
+        "name": "Centre sportif de la Garenne",
+        "operator": "Ville de Sion",
+        "sport": "soccer;bmx",
+        "website": "https://www.sion.ch/fr/admin/prestations/?dienst_id=35678&highlight=garenne",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3227249,
+          46.2206807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692228175",
+      "properties": {
+        "@id": "way/692228175",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.316026,
+          46.2077125
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/697336404",
+      "properties": {
+        "@id": "way/697336404",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3551398,
+          46.2367406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/760218218",
+      "properties": {
+        "@id": "way/760218218",
+        "amenity": "cafe",
+        "building": "yes",
+        "height": "3",
+        "indoor_seating": "no",
+        "name": "Le Cube",
+        "opening_hours:signed": "no",
+        "outdoor_seating": "no",
+        "takeaway": "only",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587999,
+          46.2275968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/819544405",
+      "properties": {
+        "@id": "way/819544405",
+        "addr:street": "Passage des Marianistes",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "name": "Piscine de plein air de la Sitterie",
+        "sport": "swimming",
+        "website": "https://www.sion.ch/infrastructuressportives/17951",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3584477,
+          46.2396313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/862072535",
+      "properties": {
+        "@id": "way/862072535",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3325763,
+          46.2249916
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/899617864",
+      "properties": {
+        "@id": "way/899617864",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3466329,
+          46.2343903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/899617871",
+      "properties": {
+        "@id": "way/899617871",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3458102,
+          46.2350697
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/912083673",
+      "properties": {
+        "@id": "node/912083673",
+        "amenity": "restaurant",
+        "name": "Au Vieux Valais"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3594844,
+          46.23301
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/912083675",
+      "properties": {
+        "@id": "node/912083675",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Châteaux",
+        "amenity": "restaurant",
+        "contact:facebook": "https://www.facebook.com/cafedeschateaux/",
+        "contact:instagram": "https://www.instagram.com/cafedeschateaux_sion/",
+        "email": "cafedeschateaux@outlook.com",
+        "name": "Café des Chateaux",
+        "opening_hours": "Th-Mo 09:00-24:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 13 96",
+        "takeaway": "yes",
+        "toilets:wheelchair": "no",
+        "website": "https://www.cafedeschateaux.ch/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3607926,
+          46.2339373
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/912083691",
+      "properties": {
+        "@id": "node/912083691",
+        "amenity": "restaurant",
+        "check_date:opening_hours": "2025-08-05",
+        "contact:facebook": "https://www.facebook.com/people/Restaurant-LEnclos-de-Val%C3%A8re/61559935876779/",
+        "email": "restaurant@enclosdevalere.ch",
+        "name": "L'Enclos de Valère",
+        "opening_hours": "Tu-Sa 09:00-24:00",
+        "phone": "+41 27 323 32 30",
+        "website": "https://www.enclosdevalere.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3627718,
+          46.2346744
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931436804",
+      "properties": {
+        "@id": "way/931436804",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3477802,
+          46.2380089
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931436811",
+      "properties": {
+        "@id": "way/931436811",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.347154,
+          46.2352228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931436821",
+      "properties": {
+        "@id": "way/931436821",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3474863,
+          46.2320905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/931926742",
+      "properties": {
+        "@id": "way/931926742",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.348276,
+          46.2352546
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/936238389",
+      "properties": {
+        "@id": "way/936238389",
+        "access": "customers",
+        "leisure": "swimming_pool",
+        "location": "outdoor",
+        "sport": "surfing",
+        "swimming_pool": "above",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3238308,
+          46.214073
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/966220130",
+      "properties": {
+        "@id": "way/966220130",
+        "addr:city": "Sion",
+        "addr:housenumber": "65",
+        "addr:postcode": "1950",
+        "addr:street": "Route d'Aproz",
+        "description": "Located in Sion, in the heart of the Alps, Alaïa Bay is the very first wave pool in Mainland Europe. From beginners to experienced surfers, we have waves for everybody.",
+        "email": "hello@alaiabay.ch",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "location": "outdoor",
+        "name": "Alaïa Bay",
+        "opening_hours": "Mo-Th 09:00-22:00; Fr-Sa 08:00-23:00; Su 08:00-22:00",
+        "phone": "+41 27 322 71 71",
+        "sport": "surfing",
+        "swimming_pool": "above",
+        "website": "https://alaiabay.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3238999,
+          46.2140474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/976580755",
+      "properties": {
+        "@id": "way/976580755",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.354213,
+          46.2300391
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1004931282",
+      "properties": {
+        "@id": "way/1004931282",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3633628,
+          46.2350612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1007673880",
+      "properties": {
+        "@id": "way/1007673880",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3689006,
+          46.2077558
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1007673930",
+      "properties": {
+        "@id": "way/1007673930",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3745058,
+          46.2067081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1007716113",
+      "properties": {
+        "@id": "way/1007716113",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3574761,
+          46.2125399
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1008975999",
+      "properties": {
+        "@id": "node/1008975999",
+        "amenity": "cafe",
+        "name": "Guérite Brûlefer",
+        "source": "GPS survey 2010.11.27",
+        "website": "https://celliers.ch/oenoparc/#brulefer"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3725493,
+          46.2430315
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1047246122",
+      "properties": {
+        "@id": "way/1047246122",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3964337,
+          46.2289509
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1047246128",
+      "properties": {
+        "@id": "way/1047246128",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3978314,
+          46.2286018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1047246130",
+      "properties": {
+        "@id": "way/1047246130",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3994953,
+          46.2282517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1047392270",
+      "properties": {
+        "@id": "way/1047392270",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3979996,
+          46.234425
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1049727055",
+      "properties": {
+        "@id": "node/1049727055",
+        "addr:city": "Sion",
+        "addr:housenumber": "2",
+        "addr:postcode": "1950",
+        "addr:street": "Place de la Gare",
+        "amenity": "cafe",
+        "indoor_seating": "yes",
+        "name": "Grand Café",
+        "opening_hours": "Mo-Su,PH 06:00-19:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 323 28 21"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587015,
+          46.2277098
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1050477956",
+      "properties": {
+        "@id": "way/1050477956",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4039449,
+          46.2295276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1050505056",
+      "properties": {
+        "@id": "way/1050505056",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3993614,
+          46.2351625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1050505085",
+      "properties": {
+        "@id": "way/1050505085",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3998354,
+          46.2354593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1050509889",
+      "properties": {
+        "@id": "way/1050509889",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4003512,
+          46.2347712
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1052251549",
+      "properties": {
+        "@id": "way/1052251549",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4013925,
+          46.233517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1052626604",
+      "properties": {
+        "@id": "way/1052626604",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4044116,
+          46.2368187
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1054158071",
+      "properties": {
+        "@id": "way/1054158071",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4052758,
+          46.2338124
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1054330251",
+      "properties": {
+        "@id": "way/1054330251",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4043436,
+          46.2341698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1055797324",
+      "properties": {
+        "@id": "way/1055797324",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4071802,
+          46.2336178
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1055797347",
+      "properties": {
+        "@id": "way/1055797347",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4082502,
+          46.2331222
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1055797355",
+      "properties": {
+        "@id": "way/1055797355",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.409085,
+          46.2334429
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1055801915",
+      "properties": {
+        "@id": "way/1055801915",
+        "access": "no",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4069654,
+          46.2314614
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1413634301",
+      "properties": {
+        "@id": "node/1413634301",
+        "addr:housenumber": "8",
+        "addr:street": "rue du Vieux-Moulin",
+        "amenity": "restaurant",
+        "name": "L'agora",
+        "postal_code": "1950"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3615265,
+          46.2374741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1413656513",
+      "properties": {
+        "@id": "node/1413656513",
+        "addr:housenumber": "19",
+        "addr:postcode": "1950",
+        "addr:street": "Place de la Majorie",
+        "fee": "yes",
+        "museum": "art",
+        "name": "Musée d'art du Valais",
+        "opening_hours": "Oct-May: Tu-Su 11:00-17:00; Jun-Sep: Tu-Su 11:00-18:00",
+        "phone": "+41 27 606 46 90",
+        "tourism": "museum",
+        "website": "https://www.musees-valais.ch/musee-dart/presentation.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3611157,
+          46.2341196
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1413663490",
+      "properties": {
+        "@id": "node/1413663490",
+        "addr:housenumber": "12",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Châteaux",
+        "fee": "yes",
+        "museum": "nature",
+        "name": "Musée de la nature",
+        "opening_hours": "Oct-May: Tu-Su 11:00-17:00; Jun-Sep: Tu-Su 11:00-18:00",
+        "tourism": "museum",
+        "website": "https://www.musees-valais.ch/musee-de-la-nature/presentation.html",
+        "wikimedia_commons": "File:Musée de la nature du Valais © Musées cantonaux du Valais, Sion. Photo Christopher Chung.jpg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3619494,
+          46.2343031
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1413673056",
+      "properties": {
+        "@id": "node/1413673056",
+        "name": "Musée de l'Evêché",
+        "tourism": "museum",
+        "website": "https://diocese-sion.ch/",
+        "wikidata": "Q27488913"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3583405,
+          46.233432
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427907170",
+      "properties": {
+        "@id": "way/1427907170",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4040216,
+          46.2338477
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910354",
+      "properties": {
+        "@id": "way/1427910354",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.413328,
+          46.2488285
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910355",
+      "properties": {
+        "@id": "way/1427910355",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4130318,
+          46.2489571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910356",
+      "properties": {
+        "@id": "way/1427910356",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4124983,
+          46.2491114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910357",
+      "properties": {
+        "@id": "way/1427910357",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4115354,
+          46.248456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910358",
+      "properties": {
+        "@id": "way/1427910358",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4115545,
+          46.248136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910359",
+      "properties": {
+        "@id": "way/1427910359",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4126045,
+          46.2478579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910360",
+      "properties": {
+        "@id": "way/1427910360",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4121818,
+          46.2475216
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910361",
+      "properties": {
+        "@id": "way/1427910361",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4119287,
+          46.2471566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910362",
+      "properties": {
+        "@id": "way/1427910362",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4128628,
+          46.246408
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910363",
+      "properties": {
+        "@id": "way/1427910363",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4136514,
+          46.2462598
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910364",
+      "properties": {
+        "@id": "way/1427910364",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4136845,
+          46.2459462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910365",
+      "properties": {
+        "@id": "way/1427910365",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4132969,
+          46.245931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910366",
+      "properties": {
+        "@id": "way/1427910366",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4134082,
+          46.2485689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910367",
+      "properties": {
+        "@id": "way/1427910367",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4138693,
+          46.2480937
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910369",
+      "properties": {
+        "@id": "way/1427910369",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.417212,
+          46.2467486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910370",
+      "properties": {
+        "@id": "way/1427910370",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4170362,
+          46.2466145
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427910371",
+      "properties": {
+        "@id": "way/1427910371",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4183755,
+          46.2467131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427922260",
+      "properties": {
+        "@id": "way/1427922260",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.412275,
+          46.2513993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427922261",
+      "properties": {
+        "@id": "way/1427922261",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4120005,
+          46.2511531
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427922262",
+      "properties": {
+        "@id": "way/1427922262",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4149443,
+          46.2517793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1427922268",
+      "properties": {
+        "@id": "way/1427922268",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4120982,
+          46.2518177
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428282242",
+      "properties": {
+        "@id": "way/1428282242",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3950904,
+          46.2303486
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428282243",
+      "properties": {
+        "@id": "way/1428282243",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4077827,
+          46.2319819
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428567527",
+      "properties": {
+        "@id": "way/1428567527",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4113094,
+          46.2474062
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428567528",
+      "properties": {
+        "@id": "way/1428567528",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4115085,
+          46.2468882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428567529",
+      "properties": {
+        "@id": "way/1428567529",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4106277,
+          46.2468875
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428567534",
+      "properties": {
+        "@id": "way/1428567534",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4138265,
+          46.2464559
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1428567535",
+      "properties": {
+        "@id": "way/1428567535",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4140434,
+          46.2465123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1574851829",
+      "properties": {
+        "@id": "way/1574851829",
+        "access": "private",
+        "leisure": "swimming_pool",
+        "source": "Swiss Image 2026",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3470951,
+          46.2375932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1787045266",
+      "properties": {
+        "@id": "node/1787045266",
+        "addr:city": "Sion",
+        "addr:housenumber": "6",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "restaurant",
+        "check_date": "2025-02-26",
+        "name": "Brasserie du Grand-Pont",
+        "opening_hours": "Mo-Fr 08:00-24:00; Sa 09:00-24:00",
+        "phone": "+41 27 322 20 96",
+        "website": "https://grand-pont.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3606775,
+          46.2335961
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1974173823",
+      "properties": {
+        "@id": "node/1974173823",
+        "addr:city": "Sion",
+        "addr:housenumber": "19",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de la Dixence",
+        "amenity": "fast_food",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "name": "Cap Cap",
+        "opening_hours": "Su,Mo off; Tu-Sa 10:00-14:00,18:00-22:00; PH 17:00-22:00",
+        "phone": "+41 79 539 03 09",
+        "website": "https://www.cap-cap.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3636837,
+          46.2306818
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2297037785",
+      "properties": {
+        "@id": "node/2297037785",
+        "addr:city": "Sion",
+        "addr:housenumber": "2",
+        "addr:postcode": "1950",
+        "addr:street": "rue de la Cotzette",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "name": "Il Pulcinella",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3634766,
+          46.2402383
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2303838662",
+      "properties": {
+        "@id": "node/2303838662",
+        "amenity": "restaurant",
+        "name": "La Glacière"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603015,
+          46.2358807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2303838711",
+      "properties": {
+        "@id": "node/2303838711",
+        "addr:city": "Sion",
+        "addr:housenumber": "52",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Vieux-Moulin",
+        "alt_name": "Restaurant Brasserie Valaisanne Valaisane",
+        "amenity": "restaurant",
+        "name": "Restaurant Valaisanne",
+        "website": "https://www.restaurantvalaisanne.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3609109,
+          46.2412446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2319805379",
+      "properties": {
+        "@id": "node/2319805379",
+        "addr:city": "Sion",
+        "addr:housenumber": "33",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "check_date": "2023-10-13",
+        "name": "Zenhäusern",
+        "opening_hours": "05:45-19:00; Jan-Feb Sa,Su 05:45-18:30",
+        "operator": "Zenhäusern Frères SA",
+        "phone": "+41 27 327 27 21",
+        "shop": "bakery",
+        "wheelchair": "yes",
+        "wheelchair:description": "Petite restauration"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3617784,
+          46.2318854
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2319805381",
+      "properties": {
+        "@id": "node/2319805381",
+        "addr:city": "Sion",
+        "addr:housenumber": "37",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "amenity": "restaurant",
+        "cuisine": "sushi",
+        "name": "Coucou Sushi",
+        "opening_hours": "Mo-Sa 11:00-14:30,16:45-21:30",
+        "phone": "+41 27 203 10 10",
+        "website": "https://coucousushi-sion.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3620193,
+          46.2321262
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2322845887",
+      "properties": {
+        "@id": "node/2322845887",
+        "amenity": "restaurant",
+        "name": "La Sitterie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3599185,
+          46.240255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2329071134",
+      "properties": {
+        "@id": "node/2329071134",
+        "addr:housenumber": "60",
+        "addr:street": "Avenue de France",
+        "name": "Les peupliers",
+        "opening_hours": "Mo-Fr 07:00-18:30; Sa 07:00-12:00; Su 07:30-12:00",
+        "phone": "+41 27 565 51 77",
+        "shop": "bakery",
+        "website": "https://www.restolespeupliers.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3502489,
+          46.2288223
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2352319485",
+      "properties": {
+        "@id": "node/2352319485",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de Tourbillon",
+        "amenity": "restaurant",
+        "cuisine": "korean",
+        "name": "Chez Lin",
+        "opening_hours": "10:30-14:30,18:00-22:30; Fr,Sa 10:30-14:30,18:00-23:30",
+        "phone": "+41 27 322 11 66",
+        "website": "https://www.chez-lin-sion.ch",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.359813,
+          46.2283926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405543816",
+      "properties": {
+        "@id": "node/2405543816",
+        "addr:housenumber": "3",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "fast_food",
+        "brand": "McDonald's",
+        "brand:wikidata": "Q38076",
+        "brand:wikipedia": "en:McDonald's",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "burger",
+        "name": "McDonald's",
+        "opening_hours": "Su-Th 09:00-00:00; Fr-Sa 09:00-01:00",
+        "operator": "McDonald's",
+        "takeaway": "yes",
+        "website:menu": "https://www.mcdonalds.com/ch/de-ch/menu.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3588626,
+          46.2282591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2405732295",
+      "properties": {
+        "@id": "node/2405732295",
+        "amenity": "restaurant",
+        "name": "Le pic vert",
+        "opening_hours": "Mo-Su 08:00-20:00",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3137869,
+          46.2114008
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2409677523",
+      "properties": {
+        "@id": "node/2409677523",
+        "addr:housenumber": "17",
+        "addr:street": "Avenue Ritz",
+        "amenity": "restaurant",
+        "cuisine": "pizza;italian",
+        "name": "Stella Marina",
+        "opening_hours": "Mo-Th 07:30-23:00; Fr 07:30-00:00; Sa 11:00-14:30, 18:00-00:00; Su 11:00-14:30, 18:00-23:00",
+        "phone": "+41 27 322 04 55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3586405,
+          46.2354693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2409677655",
+      "properties": {
+        "@id": "node/2409677655",
+        "amenity": "cafe",
+        "name": "Bar Le Lido"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596226,
+          46.2305693
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2410939900",
+      "properties": {
+        "@id": "node/2410939900",
+        "addr:city": "Sion",
+        "addr:housenumber": "1",
+        "addr:postcode": "1950",
+        "addr:street": "Route des Aviateurs",
+        "amenity": "restaurant",
+        "name": "Restaurant des Aviateurs",
+        "opening_hours": "Mo-Fr 06:00-16:00",
+        "phone": "+41273230411",
+        "phone:mobile": "+41 78 910 15 90",
+        "wheelchair": "yes",
+        "wheelchair:description": "Toilette handicapé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3355205,
+          46.2191324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2457630713",
+      "properties": {
+        "@id": "node/2457630713",
+        "addr:city": "Sion",
+        "addr:housenumber": "10",
+        "addr:postcode": "1950",
+        "addr:street": "Route des Ecussons",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "Restaurant Camping Sedunum",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 346 42 68",
+        "reservation": "yes",
+        "toilets": "yes",
+        "website": "https://www.camping-sedunum.ch/fr/restaurant/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3120519,
+          46.2114043
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2476582408",
+      "properties": {
+        "@id": "node/2476582408",
+        "air_conditioning": "yes",
+        "amenity": "restaurant",
+        "cuisine": "italian;pizza",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Pizzeria du pont du Rhône",
+        "opening_hours": "PH,Mo-Sa 09:00-24:00",
+        "outdoor_seating": "yes",
+        "smoking": "outside"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3700792,
+          46.2281122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2523374439",
+      "properties": {
+        "@id": "node/2523374439",
+        "addr:city": "Sion",
+        "addr:housenumber": "5",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "check_date": "2026-10-06",
+        "check_date:opening_hours": "2026-10-06",
+        "cuisine": "italian;pizza;regional",
+        "internet_access": "wlan",
+        "name": "La Désalpe",
+        "opening_hours": "Tu-We 10:00-14:30, 17:30-23:00; Th 10:00-15:00, 17:30-23:00; Fr 10:00-15:00, 17:30-23:45; Sa 10:00-15:00, 17:30-00:00",
+        "website": "https://www.ladesalpe.ch/",
+        "website:menu": "https://www.ladesalpe.ch/menus-carte/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3568486,
+          46.2280858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2523374453",
+      "properties": {
+        "@id": "node/2523374453",
+        "addr:city": "Sion",
+        "addr:housenumber": "8",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "pizza",
+        "name": "Pizzeria de la Poste",
+        "opening_hours": "Mo-Fr 07:30-00:00; Sa-Su 08:00-00:00",
+        "phone": "+4127 322 20 42",
+        "website": "https://pizzeriadelaposte.ch",
+        "website:menu": "https://pizzeriadelaposte.ch/carte"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3581555,
+          46.2281803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2685597162",
+      "properties": {
+        "@id": "node/2685597162",
+        "amenity": "restaurant",
+        "name": "restaurant des îles"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3215278,
+          46.2115464
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2694490767",
+      "properties": {
+        "@id": "node/2694490767",
+        "fee": "yes",
+        "museum": "prison",
+        "name": "Le Pénitencier",
+        "opening_hours": "Oct-May: Tu-Su 11:00-17:00; Jun-Sep: Tu-Su 11:00-18:00",
+        "tourism": "museum",
+        "website": "https://www.musees-valais.ch/musees-cantonaux/centre-dexpositions-de-lancien-penitencier.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3635303,
+          46.2347623
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835404898",
+      "properties": {
+        "@id": "node/2835404898",
+        "addr:housenumber": "4",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Pré-Fleuri",
+        "brand": "Activ Fitness",
+        "brand:wikidata": "Q123747318",
+        "leisure": "fitness_centre",
+        "name": "Activ Fitness",
+        "name:fr": "Activ’fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3570653,
+          46.2289815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2878038519",
+      "properties": {
+        "@id": "node/2878038519",
+        "addr:city": "Sion",
+        "addr:country": "CH",
+        "addr:housenumber": "20",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de la bourgeoisie",
+        "amenity": "restaurant",
+        "name": "Restaurant de la Piscine",
+        "name:fr": "Restaurant de la Piscine",
+        "opening_hours": "Mo-Fr 07:00-21:00; May-Sep: Sa,Su 09:00-20:00",
+        "operator": "Alberto et Gary Tassoni",
+        "phone": "+41 27 322 92 38"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3557383,
+          46.2246224
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2977447618",
+      "properties": {
+        "@id": "node/2977447618",
+        "addr:city": "Sion",
+        "addr:housenumber": "33",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "restaurant",
+        "cuisine": "thai",
+        "name": "Sawasdee Thai",
+        "opening_hours": "Mo-Th 11:00-14:00,18:00-21:30; Tu 11:00-14:00; Fr 11:00-14:00,18:00-22:00; Sa 18:00-22:00",
+        "outdoor_seating": "yes",
+        "phone": "+41273221771",
+        "takeaway": "yes",
+        "website": "https://www.thai-sion.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3571429,
+          46.2317601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3058080934",
+      "properties": {
+        "@id": "node/3058080934",
+        "amenity": "restaurant",
+        "name": "Casa do Benfica de Sion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3690747,
+          46.2228924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3188892588",
+      "properties": {
+        "@id": "node/3188892588",
+        "amenity": "restaurant",
+        "name": "Le Rallye"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3486231,
+          46.2300102
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3292763061",
+      "properties": {
+        "@id": "node/3292763061",
+        "amenity": "restaurant",
+        "name": "l'quat sous"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3557232,
+          46.2261642
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3358483584",
+      "properties": {
+        "@id": "node/3358483584",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Trattorie d'Italia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3607872,
+          46.226474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3404184331",
+      "properties": {
+        "@id": "node/3404184331",
+        "name": "Le Plazza",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3567731,
+          46.2289647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3538028425",
+      "properties": {
+        "@id": "node/3538028425",
+        "amenity": "cafe",
+        "name": "Chez Bischoff"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3685829,
+          46.2213492
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3538069739",
+      "properties": {
+        "@id": "node/3538069739",
+        "amenity": "arts_centre",
+        "name": "Le Port Franc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3684321,
+          46.2219703
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3541189611",
+      "properties": {
+        "@id": "node/3541189611",
+        "addr:city": "Sion",
+        "addr:housenumber": "14-20",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "branch": "Sion Métropole",
+        "brand": "Migros Restaurant",
+        "brand:wikidata": "Q111803848",
+        "cuisine": "international",
+        "name": "Migros Restaurant",
+        "opening_hours": "Mo-Sa 08:00-14:30; Su, PH off",
+        "operator": "Coopérative Migros Valais",
+        "phone": "+41 27 720 68 20"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3564594,
+          46.2286894
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3541189615",
+      "properties": {
+        "@id": "node/3541189615",
+        "amenity": "cafe",
+        "cuisine": "crepe",
+        "name": "Xpresso Café"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3564905,
+          46.2288176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3576517547",
+      "properties": {
+        "@id": "node/3576517547",
+        "addr:city": "Sion",
+        "addr:housenumber": "5",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "fast_food",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "kebab",
+        "name": "Bosphorus",
+        "opening_hours": "Su-Th 10:00-23:00; Fr-Sa 10:00-00:00",
+        "operator": "Qassim Shahin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.356763,
+          46.2281457
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3585627900",
+      "properties": {
+        "@id": "node/3585627900",
+        "addr:city": "Sion",
+        "addr:housenumber": "29",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "La Tonnella",
+        "opening_hours": "Mo-Fr 10:00-22:00; Sa-Su 10:00-23:00",
+        "phone": "+41 27 322 30 01"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3615171,
+          46.2317385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3680216200",
+      "properties": {
+        "@id": "node/3680216200",
+        "addr:city": "Sion",
+        "addr:housenumber": "18",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Casernes",
+        "name": "Lucus",
+        "opening_hours": "Mo-Fr 06:30-18:30; Sa-Su 06:30-17:00",
+        "phone": "+41 27 203 39 06",
+        "shop": "bakery",
+        "website": "https://www.lucus.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3733673,
+          46.2277815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3689644398",
+      "properties": {
+        "@id": "node/3689644398",
+        "amenity": "restaurant",
+        "name": "Cafe Restaurant du Bisse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.373592,
+          46.2025276
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3696532773",
+      "properties": {
+        "@id": "node/3696532773",
+        "addr:city": "Sion",
+        "addr:housenumber": "16",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de l'Industrie",
+        "building": "yes",
+        "fee": "yes",
+        "leisure": "sports_centre",
+        "level": "1",
+        "name": "Let's Go",
+        "opening_hours": "Mo-Su 05:00-23:00",
+        "payment:cash": "yes",
+        "payment:credit_cards": "yes",
+        "payment:debit_cards": "yes",
+        "sport": "fitness;yoga;exercise"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3605801,
+          46.2263628
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3752045762",
+      "properties": {
+        "@id": "node/3752045762",
+        "addr:city": "Sion",
+        "addr:housenumber": "28",
+        "addr:postcode": "1950",
+        "addr:street": "Route des Carolins",
+        "amenity": "restaurant",
+        "cuisine": "portuguese",
+        "name": "Núcleo Sportinguista de Sion",
+        "phone": "+41 27 203 19 58"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3667515,
+          46.223857
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3777131963",
+      "properties": {
+        "@id": "node/3777131963",
+        "addr:city": "Sion",
+        "addr:housenumber": "30",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "amenity": "restaurant",
+        "name": "Le Midi",
+        "phone": "+41 27 558 81 02",
+        "website": "https://www.facebook.com/people/Le-Midi/61571403717680/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3612271,
+          46.2312437
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3785006655",
+      "properties": {
+        "@id": "node/3785006655",
+        "addr:city": "Sion",
+        "addr:housenumber": "12",
+        "addr:postcode": "1950",
+        "addr:street": "Espace des Remparts",
+        "amenity": "restaurant",
+        "capacity": "50",
+        "cuisine": "pizza",
+        "name": "Don Carlos",
+        "opening_hours": "Mo-Sa 08:00-24:00; Su 09:00-24:00",
+        "phone": "+41 27 322 24 54",
+        "smoking": "outside",
+        "takeaway": "yes",
+        "website": "http://www.don-carlos.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.359824,
+          46.2314781
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3874837667",
+      "properties": {
+        "@id": "node/3874837667",
+        "amenity": "cafe",
+        "name": "L'Oasis"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3491037,
+          46.2287948
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3874840886",
+      "properties": {
+        "@id": "node/3874840886",
+        "addr:housenumber": "15",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "name": "Resto Verso",
+        "opening_hours": "Mo, Tu 11:00-22:00; We, Th, Su 11:00-15:00; Fr, Sa 11:00-23:00",
+        "phone": "+41275655401",
+        "website": "https://www.restoverso.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3551953,
+          46.2283953
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876197164",
+      "properties": {
+        "@id": "node/3876197164",
+        "addr:city": "Sion",
+        "addr:housenumber": "15",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "cafe",
+        "name": "Couleur Café",
+        "opening_hours": "Mo,Tu 09:00-19:30; We-Fr 08:30-21:00; Sa 10:00-15:00,18:00-20:00",
+        "phone": "+41 27 323 48 18"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3578544,
+          46.2293571
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876214004",
+      "properties": {
+        "@id": "node/3876214004",
+        "addr:city": "Sion",
+        "addr:housenumber": "31",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "amenity": "restaurant",
+        "name": "Café de la Place",
+        "opening_hours": "Mo-Sa 07:00-00:00; Su 09:00-13:00",
+        "phone": "+41 27 322 18 26"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3616329,
+          46.231777
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876214045",
+      "properties": {
+        "@id": "node/3876214045",
+        "amenity": "cinema",
+        "name": "L'Arlequin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3607866,
+          46.2301979
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876239954",
+      "properties": {
+        "@id": "node/3876239954",
+        "addr:housenumber": "3",
+        "addr:street": "Avenue du Midi",
+        "amenity": "restaurant",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "name": "Manor",
+        "name:fr": "Manora",
+        "opening_hours": "Mo-Th 07:30-18:30; Fr 07:30-20:00; Sa 07:30-17:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3593014,
+          46.2310673
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876246291",
+      "properties": {
+        "@id": "node/3876246291",
+        "amenity": "restaurant",
+        "brand": "Coop Restaurant",
+        "brand:wikidata": "Q432564",
+        "check_date": "2025-02-26",
+        "cuisine": "german",
+        "indoor_seating": "yes",
+        "name": "Coop Restaurant",
+        "outdoor_seating": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3631627,
+          46.2317753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3930314051",
+      "properties": {
+        "@id": "node/3930314051",
+        "addr:city": "Sion",
+        "addr:housenumber": "17a",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "restaurant",
+        "cuisine": "vietnamese",
+        "name": "Ô Palais Kinh Do",
+        "opening_hours": "Tu-Sa 09:00-23:00",
+        "phone": "+41 27 322 04 41",
+        "website": "https://www.palaiskinhdo.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3576979,
+          46.2293218
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3943081975",
+      "properties": {
+        "@id": "node/3943081975",
+        "addr:city": "Sion",
+        "addr:housenumber": "87d",
+        "addr:postcode": "1950",
+        "addr:street": "Route de Riddes",
+        "amenity": "theatre",
+        "contact:instagram": "theatre.indocile",
+        "name": "Théâtre Indocile",
+        "operator": "Théâtre Indocile",
+        "website": "https://www.theatreindocile.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3684531,
+          46.2215326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4264275491",
+      "properties": {
+        "@id": "node/4264275491",
+        "addr:city": "Sion",
+        "addr:housenumber": "32",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "restaurant",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "mexican",
+        "name": "La Bodega",
+        "opening_hours": "Mo-Sa 10:30-22:30",
+        "phone": "+41 27 322 08 09",
+        "website": "https://bodegasion.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3579598,
+          46.231185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4287448825",
+      "properties": {
+        "@id": "node/4287448825",
+        "addr:city": "Sion",
+        "addr:housenumber": "14",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Scex",
+        "amenity": "restaurant",
+        "check_date:opening_hours": "2026-08-29",
+        "cuisine": "italian",
+        "diet:gluten_free": "yes",
+        "diet:halal": "no",
+        "diet:vegetarian": "yes",
+        "indoor_seating": "yes",
+        "name": "Persico",
+        "opening_hours": "Tu-Sa 09:30-14:30,18:00-23:00",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3642061,
+          46.2319988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4287483120",
+      "properties": {
+        "@id": "node/4287483120",
+        "addr:city": "Sion",
+        "addr:housenumber": "35",
+        "addr:postcode": "1950",
+        "addr:street": "Place du Midi",
+        "amenity": "restaurant",
+        "cuisine": "burger",
+        "name": "Burgerlution",
+        "opening_hours": "Mo-Sa 10:00-23:00",
+        "phone": "+41 76 612 49 71"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3619149,
+          46.2319812
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4287549974",
+      "properties": {
+        "@id": "node/4287549974",
+        "addr:city": "Sion",
+        "addr:housenumber": "6",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "cuisine": "asian",
+        "name": "Rong Town",
+        "phone": "+41 27 321 17 49"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3584028,
+          46.2281427
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4450788226",
+      "properties": {
+        "@id": "node/4450788226",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4165118,
+          46.2535195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4702004391",
+      "properties": {
+        "@id": "node/4702004391",
+        "addr:city": "Sion",
+        "addr:housenumber": "6",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Vergers",
+        "amenity": "fast_food",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "kebab",
+        "drive_through": "no",
+        "name": "Le Sultan",
+        "opening_hours": "Mo-Su 11:00-00:00",
+        "phone": "+41 27 321 31 73",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3584633,
+          46.231481
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4810423338",
+      "properties": {
+        "@id": "node/4810423338",
+        "addr:housenumber": "115",
+        "addr:postcode": "1985",
+        "addr:street": "Route d'Italie",
+        "amenity": "restaurant",
+        "check_date": "2026-08-17",
+        "check_date:opening_hours": "2026-08-17",
+        "contact:instagram": "osteria_restaurant_uvrier",
+        "cuisine": "italian;pizza",
+        "name": "L'Osteria",
+        "opening_hours": "Mo-Th 08:30-23:00; Fr-Sa 08:30-24:00",
+        "phone": "+41 27 203 64 40",
+        "website": "https://www.osteria-restaurant.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4083,
+          46.251793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4869484629",
+      "properties": {
+        "@id": "node/4869484629",
+        "addr:city": "Sion",
+        "addr:housenumber": "36",
+        "addr:postcode": "1950",
+        "addr:street": "Route de Vissigen",
+        "amenity": "cafe",
+        "name": "Le Sucré-Salé"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3720597,
+          46.2328281
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4907093421",
+      "properties": {
+        "@id": "node/4907093421",
+        "amenity": "restaurant",
+        "cuisine": "crepe",
+        "name": "La Regalette",
+        "name:fr": "La Regalette"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.360336,
+          46.2349454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4907093422",
+      "properties": {
+        "@id": "node/4907093422",
+        "addr:city": "Sion",
+        "addr:housenumber": "21",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Le Grotto de la Fontaine",
+        "name:fr": "Le Grotto de la Fontaine",
+        "opening_hours": "Mo-Sa 11:30-15:00,18:30-24:00; Tu,We off; Th 18:30-24:00; Su 11:30-15:00,18:30-24:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 323 83 77",
+        "website": "https://grotto-fontaine.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603195,
+          46.2345964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4907093423",
+      "properties": {
+        "@id": "node/4907093423",
+        "addr:city": "Sion",
+        "addr:housenumber": "23",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Au Cheval Blanc",
+        "opening_hours": "Tu-Fr 10:00-14:30,18:00-24:00; Sa 11:00-14:30,18:00-24:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 18 67",
+        "website": "https://www.au-cheval-blanc.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603244,
+          46.2347221
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5141032529",
+      "properties": {
+        "@id": "node/5141032529",
+        "addr:housenumber": "11",
+        "addr:street": "rue du Vieux Village",
+        "name": "Boulangerie Délèze Pierre-Gilbert",
+        "opening_hours": "Tu-Fr 06:30-12:00, 13:30-18:00; Sa-Su 06:30-12:00",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4027224,
+          46.230321
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5143511521",
+      "properties": {
+        "@id": "node/5143511521",
+        "fee": "yes",
+        "museum": "history",
+        "name": "Musée d'histoire du Valais",
+        "name:de": "Geschichtsmuseum Wallis",
+        "name:en": "Valais History Museum",
+        "name:fr": "Musée d'histoire du Valais",
+        "opening_hours": "Oct-May: Tu-Su 11:00-17:00; Jun-Sep: Tu-Su 11:00-18:00",
+        "phone": "+41 27 606 47 15",
+        "tourism": "museum",
+        "website": "https://www.musees-valais.ch/musee-histoire/presentation/itemlist/category/69-musee-d-histoire.html"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3642102,
+          46.2339455
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5171463136",
+      "properties": {
+        "@id": "node/5171463136",
+        "addr:city": "Sion",
+        "addr:housenumber": "1",
+        "addr:postcode": "1950",
+        "addr:street": "Passage Supersaxo",
+        "amenity": "restaurant",
+        "cuisine": "regional;french;steak_house",
+        "name": "Le Coq en Pâte",
+        "opening_hours": "Tu-Sa 11:30-15:00, 18:00-00:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 346 22 33",
+        "smoking": "outside",
+        "website": "https://www.coqenpate.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3600828,
+          46.2331545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5323541982",
+      "properties": {
+        "@id": "node/5323541982",
+        "addr:housenumber": "28",
+        "addr:street": "Avenue de Tourbillon",
+        "amenity": "restaurant",
+        "cuisine": "lebanese",
+        "indoor_seating": "yes",
+        "name": "Al-Beirout",
+        "opening_hours": "Tu-Sa 10:00-14:00,17:00-23:00; Tu 10:00-23:00",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3630929,
+          46.2289116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5323678136",
+      "properties": {
+        "@id": "node/5323678136",
+        "amenity": "restaurant",
+        "check_date": "2025-02-27",
+        "name": "Le Ticino"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3612076,
+          46.2306349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5372393928",
+      "properties": {
+        "@id": "node/5372393928",
+        "addr:housenumber": "5",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "fast_food",
+        "check_date": "2026-10-06",
+        "check_date:opening_hours": "2026-10-06",
+        "cuisine": "kebab",
+        "name": "Antalya Express Kebap",
+        "opening_hours": "Su-Th 09:00-00:00; Fr-Sa 09:00-01:00",
+        "self_service": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3588385,
+          46.2284175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5372408321",
+      "properties": {
+        "@id": "node/5372408321",
+        "amenity": "restaurant",
+        "cuisine": "chinese;thai",
+        "name": "Gourmandises d'Asie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3582942,
+          46.2281682
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5407181835",
+      "properties": {
+        "@id": "node/5407181835",
+        "amenity": "theatre",
+        "name": "Theatro Comico"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.358992,
+          46.235191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5506735526",
+      "properties": {
+        "@id": "node/5506735526",
+        "addr:city": "Sion",
+        "addr:housenumber": "17",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Conthey",
+        "amenity": "restaurant",
+        "cuisine": "local;french",
+        "name": "Taquin Restaurant",
+        "opening_hours": "Tu-Sa 11:30-15:00,18:30-24:00",
+        "phone": "+41 27 322 98 69"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3588933,
+          46.2329739
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5506753422",
+      "properties": {
+        "@id": "node/5506753422",
+        "addr:city": "Sion",
+        "addr:housenumber": "10",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Conthey",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "indoor_seating": "yes",
+        "name": "Pinte Contheysanne",
+        "opening_hours": "Tu-Th 10:00-23:00; Fr 09:00-24:00; Sa 10:00-24:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 08 08",
+        "website": "https://www.pintecontheysanne.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.359861,
+          46.2333776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6137536624",
+      "properties": {
+        "@id": "node/6137536624",
+        "addr:city": "Sion",
+        "addr:housenumber": "45",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "level": "0",
+        "name": "Le Trait d'union",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 346 53 64",
+        "smoking": "no",
+        "start_date": "2014",
+        "website": "https://www.orif.ch/nos-restaurants/le-trait-dunion/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3555334,
+          46.2311385
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6412107534",
+      "properties": {
+        "@id": "node/6412107534",
+        "addr:city": "Sion",
+        "addr:housenumber": "1",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Gravelone",
+        "amenity": "restaurant",
+        "check_date": "2025-02-26",
+        "cuisine": "Érythrée",
+        "diet:vegetarian": "yes",
+        "name": "Abyssinia",
+        "opening_hours": "Mo-Th 10:00-23:00; Fr 10:00-24:00; Sa 11:00-14:00,18:00-24:00, Su 11:00-14:00,18:00-22:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 87 98;+41 78 788 28 75",
+        "website": "https://abyssinia-vs.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3581357,
+          46.2353384
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6412107536",
+      "properties": {
+        "@id": "node/6412107536",
+        "addr:city": "Sion",
+        "addr:housenumber": "31",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue Ritz",
+        "amenity": "restaurant",
+        "name": "Ritz Lounge Bar",
+        "opening_hours": "Mo-Tu 07:30-22:00; We-Th 07:30-23:00; Fr 07:30-24:00; Sa 08:30-24:00; Su off",
+        "phone": "+41 27 327 65 02",
+        "website": "https://www.ritzloungebar.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3597649,
+          46.2357527
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6412107538",
+      "properties": {
+        "@id": "node/6412107538",
+        "name": "Le Délice du Grand-Pont",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3606501,
+          46.2352075
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6434184800",
+      "properties": {
+        "@id": "node/6434184800",
+        "addr:city": "Sion",
+        "addr:housenumber": "29",
+        "addr:postcode": "1950",
+        "addr:street": "Cour de la Gare",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "diet:vegan": "yes",
+        "diet:vegetarian": "yes",
+        "name": "Luigia",
+        "opening_hours": "Mo-Th 11:30-14:00,18:30-23:00; Fr 11:30-14:00,18:00-23:00; Sa,Su 12:00-23:00",
+        "phone": "+41 27 322 77 00",
+        "website": "https://luigia.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3664112,
+          46.2294603
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6434184801",
+      "properties": {
+        "@id": "node/6434184801",
+        "addr:city": "Sion",
+        "addr:housenumber": "27",
+        "addr:postcode": "1951",
+        "addr:street": "Cour de la Gare",
+        "amenity": "fast_food",
+        "check_date:opening_hours": "2023-05-31",
+        "contact:facebook": "https://www.facebook.com/inglewoodhamburgers/",
+        "contact:instagram": "inglewoodburgers",
+        "cuisine": "burger",
+        "drive_through": "no",
+        "name": "Inglewood",
+        "opening_hours": "Tu-Th 11:30-13:45,18:30-21:30; Fr 11:30-13:45,18:30-22:00; Sa 12:00-14:30,18:30-22:00; Su 12:00-14:30,18:30-21:30",
+        "phone": "+41 27 307 13 13",
+        "website": "https://inglewood.ch/en/restaurant/burgers-sion-cour-de-gare/",
+        "website:menu": "https://inglewood.ch/en/menu/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3662214,
+          46.2293535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6444155085",
+      "properties": {
+        "@id": "node/6444155085",
+        "addr:city": "Sion",
+        "addr:housenumber": "13",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Conthey",
+        "amenity": "restaurant",
+        "cuisine": "local",
+        "name": "Alex",
+        "opening_hours": "Tu-Th 11:00-14:30,17:30-23:00; Fr-Sa 11:00-14:30,17:30-24:00",
+        "website": "https://www.alexrestaurant.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3592668,
+          46.2330696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6617550689",
+      "properties": {
+        "@id": "node/6617550689",
+        "addr:city": "Sion",
+        "addr:housenumber": "31",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Creusets",
+        "cuisine": "burger",
+        "drive_through": "no",
+        "fee": "yes",
+        "museum": "cinema",
+        "name": "Maison du Diable",
+        "opening_hours": "We-Fr 16:00-20:00; Sa 14:00-18:00; Su 11:00-15:00",
+        "operator": "Fondation Fellini",
+        "operator:type": "foundation",
+        "phone": "+41 77 269 87 17",
+        "tourism": "museum",
+        "website": "http://www.fondation-fellini.ch/fr/pages/maison-du-diable/la-maison-du-diable-246"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3584011,
+          46.2287253
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6630814256",
+      "properties": {
+        "@id": "node/6630814256",
+        "addr:city": "Sion",
+        "addr:postcode": "1950",
+        "addr:street": "Espace des Remparts",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "description": "Restaurant chinois",
+        "name": "Chez Chou",
+        "opening_hours": "Mo-Sa 10:30-14:00; Tu-Th 18:00-22:00; Fr, Sa 18:00-00:00",
+        "website": "https://restaurantchezchou.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3601233,
+          46.2315555
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6630814257",
+      "properties": {
+        "@id": "node/6630814257",
+        "addr:city": "Sion",
+        "addr:housenumber": "27",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "cuisine": "brasserie",
+        "name": "Les Brasseurs Sion",
+        "opening_hours": "Mo-Th 11:00-00:00; Fr,Sa 11:00-01:00; Su 11:00-24:00",
+        "phone": "+41 27 328 60 60",
+        "smoking": "outside",
+        "website": "http://www.les-brasseurs.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3582459,
+          46.2321729
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6881909285",
+      "properties": {
+        "@id": "node/6881909285",
+        "addr:city": "Sion",
+        "addr:housenumber": "1",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Vergers",
+        "amenity": "fast_food",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "sandwich;wrap;salad",
+        "drive_through": "no",
+        "name": "Fresh Sandwich",
+        "opening_hours": "Mo-Fr 11:30-16:00",
+        "phone": "+41 79 955 01 47",
+        "website": "https://www.freshsandwich.ch/",
+        "website:menu": "https://www.freshsandwich.ch/menu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3581837,
+          46.2315653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6916065077",
+      "properties": {
+        "@id": "node/6916065077",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "indoor_seating": "yes",
+        "name": "Arte Pizza",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3629853,
+          46.2288845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6938821686",
+      "properties": {
+        "@id": "node/6938821686",
+        "addr:housenumber": "35",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "cafe",
+        "name": "Le Chat d'Or",
+        "website": "https://www.facebook.com/LoungeBarLCO/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3604494,
+          46.2355389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7047572115",
+      "properties": {
+        "@id": "node/7047572115",
+        "addr:housenumber": "25",
+        "addr:street": "Rue du Rhône",
+        "amenity": "restaurant",
+        "name": "Taverne sédunoise",
+        "phone": "+41273222122"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3615716,
+          46.2320366
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7097945114",
+      "properties": {
+        "@id": "node/7097945114",
+        "amenity": "fast_food",
+        "cuisine": "tacos",
+        "drive_through": "no",
+        "name": "M&S Tacos"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.359103,
+          46.2314389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7643429888",
+      "properties": {
+        "@id": "node/7643429888",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "name": "Le Rive Gauche",
+        "outdoor_seating": "yes",
+        "website": "https://www.rg3977.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603137,
+          46.2328844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7784577951",
+      "properties": {
+        "@id": "node/7784577951",
+        "addr:city": "Sion",
+        "addr:housenumber": "40",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de l'Industrie",
+        "amenity": "cafe",
+        "name": "La Cabine",
+        "opening_hours": "Tu-Fr 09:00-22:00",
+        "website": "https://lacabine.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3650451,
+          46.2271465
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7784596060",
+      "properties": {
+        "@id": "node/7784596060",
+        "amenity": "restaurant",
+        "name": "L'Escale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3668595,
+          46.2274794
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7784596061",
+      "properties": {
+        "@id": "node/7784596061",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3688486,
+          46.2285122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8043680537",
+      "properties": {
+        "@id": "node/8043680537",
+        "addr:city": "Sion",
+        "addr:street": "Rue de la Majorie",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Colonie italienne"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3615383,
+          46.234747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8247128629",
+      "properties": {
+        "@id": "node/8247128629",
+        "addr:housenumber": "69",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "cuisine": "crepe",
+        "name": "Verso l'Alto",
+        "opening_hours": "We,Th 18:00-22:00; Fr,Sa 16:00-22:00; Su 16:00-21:00",
+        "phone": "+41273238915",
+        "website": "https://versolalto.ch/creperie/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3507659,
+          46.2303458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8358643709",
+      "properties": {
+        "@id": "node/8358643709",
+        "addr:city": "Sion",
+        "addr:housenumber": "9",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Tanneries",
+        "amenity": "restaurant",
+        "name": "C ça",
+        "opening_hours": "Tu-Th 10:00-24:00; Fr-Sa 10:00-01:00",
+        "phone": "+41 27 322 44 02",
+        "website": "https://www.c-ca.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3617188,
+          46.232633
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8358643714",
+      "properties": {
+        "@id": "node/8358643714",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.362382,
+          46.2345024
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8358657734",
+      "properties": {
+        "@id": "node/8358657734",
+        "addr:housenumber": "11",
+        "addr:street": "Rue du Rhône",
+        "amenity": "restaurant",
+        "name": "La Fabrik",
+        "phone": "+41273211425"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3611255,
+          46.232754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8681221704",
+      "properties": {
+        "@id": "node/8681221704",
+        "amenity": "cafe",
+        "level": "4"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3614704,
+          46.2270151
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8684377585",
+      "properties": {
+        "@id": "node/8684377585",
+        "amenity": "fast_food",
+        "cuisine": "italian;pasta",
+        "name": "Francesca"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3572183,
+          46.2286357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8827496385",
+      "properties": {
+        "@id": "node/8827496385",
+        "amenity": "restaurant",
+        "name": "Le Cube Varone"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3822184,
+          46.2472448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9028829954",
+      "properties": {
+        "@id": "node/9028829954",
+        "addr:city": "Pont-de-la-Morge",
+        "addr:housenumber": "84",
+        "addr:postcode": "1962",
+        "addr:street": "Rue de Savoie",
+        "amenity": "restaurant",
+        "description": "Café-Restaurant Bed and Breakfast",
+        "name": "Relai du Simplon",
+        "opening_hours": "Tu-Sa 10:00-14:30,18:00-23:00",
+        "phone": "+41272031103",
+        "website": "https://www.relaisdusimplon.ch/",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3174822,
+          46.2250061
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032014310",
+      "properties": {
+        "@id": "node/9032014310",
+        "amenity": "cafe",
+        "name": "Café le Furet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3328521,
+          46.2244883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032232758",
+      "properties": {
+        "@id": "node/9032232758",
+        "addr:city": "Sion",
+        "addr:housenumber": "138",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "fast_food",
+        "check_date": "2025-02-26",
+        "delivery": "yes",
+        "name": "Allo Tacos",
+        "outdoor_seating": "yes",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3404549,
+          46.227654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032678566",
+      "properties": {
+        "@id": "node/9032678566",
+        "check_date": "2025-02-26",
+        "name": "DeliSion",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3520982,
+          46.2317698
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032702233",
+      "properties": {
+        "@id": "node/9032702233",
+        "amenity": "restaurant",
+        "name": "La Rose de l'ouest"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3499228,
+          46.2302719
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032744034",
+      "properties": {
+        "@id": "node/9032744034",
+        "addr:housenumber": "81",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "name": "Jo Pizza",
+        "opening_hours": "Mo-Th 09:45-14:00, 17:30-22:00; Fr, Sa 09:45-14:00, 17:30-23:00",
+        "phone": "+41273227000",
+        "takeaway": "yes",
+        "website": "https://jopizza.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.348248,
+          46.2298474
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9032765485",
+      "properties": {
+        "@id": "node/9032765485",
+        "addr:city": "Pont-de-la-Morge (Sion)",
+        "addr:housenumber": "117",
+        "addr:postcode": "1962",
+        "addr:street": "Rue de Savoie",
+        "amenity": "fast_food",
+        "cuisine": "pizza",
+        "name": "Speedy Pizza",
+        "opening_hours": "Mo-Sa 11:00-13:30,18:00-21:00",
+        "phone": "+41273462194",
+        "takeaway": "only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3135025,
+          46.2245413
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9033980364",
+      "properties": {
+        "@id": "node/9033980364",
+        "amenity": "restaurant",
+        "name": "Chez Alva"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3144529,
+          46.224582
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9034030918",
+      "properties": {
+        "@id": "node/9034030918",
+        "leisure": "fitness_centre",
+        "name": "Fitness Xplode"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3357442,
+          46.2262619
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9034299493",
+      "properties": {
+        "@id": "node/9034299493",
+        "addr:city": "Sion",
+        "addr:housenumber": "10",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "changing_table": "no",
+        "cuisine": "crepe",
+        "indoor_seating": "yes",
+        "name": "Crêperie Sédunoise",
+        "opening_hours": "Mo-Fr 06:30-19:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 30 97",
+        "takeaway": "yes",
+        "toilets": "yes",
+        "toilets:wheelchair": "no",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3592748,
+          46.2327523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9035423124",
+      "properties": {
+        "@id": "node/9035423124",
+        "leisure": "fitness_centre",
+        "name": "Progym",
+        "opening_hours": "Mo-Fr 08:00-12:00,14:00-21:00; Sa 10:00-12:00,14:00-16:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3405706,
+          46.2276859
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9037020316",
+      "properties": {
+        "@id": "node/9037020316",
+        "amenity": "cafe",
+        "name": "Café l'Atlantic"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3548589,
+          46.2302913
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9037032683",
+      "properties": {
+        "@id": "node/9037032683",
+        "amenity": "restaurant",
+        "name": "Chez Chander"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3523418,
+          46.2306713
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9037109000",
+      "properties": {
+        "@id": "node/9037109000",
+        "name": "Boulangerie Dubey",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.353825,
+          46.2307996
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9037174970",
+      "properties": {
+        "@id": "node/9037174970",
+        "name": "Lucus",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3516079,
+          46.2303943
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9037174992",
+      "properties": {
+        "@id": "node/9037174992",
+        "leisure": "fitness_centre",
+        "name": "Yoga OM",
+        "sport": "yoga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3510255,
+          46.230356
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9038404429",
+      "properties": {
+        "@id": "node/9038404429",
+        "name": "No Time",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3537627,
+          46.2305211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9040825511",
+      "properties": {
+        "@id": "node/9040825511",
+        "addr:city": "Sion",
+        "addr:housenumber": "8a",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "fast_food",
+        "cuisine": "burger",
+        "indoor_seating": "yes",
+        "name": "Holy Cow!",
+        "opening_hours": "Mo-Su 11:00-22:00; Th-Sa 11:00-23:00",
+        "outdoor_seating": "yes",
+        "website": "https://www.holycow.ch/nos-restaurants/holy-cow-sion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3580816,
+          46.228475
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9041147347",
+      "properties": {
+        "@id": "node/9041147347",
+        "name": "13 Étoiles",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.415355,
+          46.252799
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9041148581",
+      "properties": {
+        "@id": "node/9041148581",
+        "amenity": "cafe",
+        "name": "L'Ecluse"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4165315,
+          46.2534014
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9045438789",
+      "properties": {
+        "@id": "node/9045438789",
+        "addr:housenumber": "7",
+        "addr:street": "Rue du Vieux-Village",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "La Sangria",
+        "opening_hours": "Mo-Fr 08:00-00:00; Sa, Su 09:00-00:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 203 29 80",
+        "toilets": "yes",
+        "website": "https://www.cafe-restaurant-sangria.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4024562,
+          46.2300931
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9066912455",
+      "properties": {
+        "@id": "node/9066912455",
+        "addr:city": "Sion",
+        "addr:housenumber": "13",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "fast_food",
+        "cuisine": "kebab;pizza",
+        "name": "Le Mondial pizza Kebab",
+        "phone": "+41273220807"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3554822,
+          46.2283516
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9079807313",
+      "properties": {
+        "@id": "node/9079807313",
+        "addr:city": "Sion",
+        "addr:housenumber": "62",
+        "addr:postcode": "1950",
+        "addr:street": "Chemin des Gardes-de-Nuit",
+        "amenity": "restaurant",
+        "cuisine": "portuguese",
+        "name": "Ateps Sion",
+        "opening_hours": "10:00-00:00; Th off"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3481535,
+          46.2182523
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9079890631",
+      "properties": {
+        "@id": "node/9079890631",
+        "addr:city": "Sion",
+        "addr:housenumber": "8",
+        "addr:postcode": "1950",
+        "addr:street": "Route d'Aproz",
+        "leisure": "fitness_centre",
+        "name": "Sion CrossFit",
+        "phone": "+41795794111",
+        "website": "https://www.sioncrossfit.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3486411,
+          46.2194588
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9083474017",
+      "properties": {
+        "@id": "node/9083474017",
+        "addr:housenumber": "7",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "cafe",
+        "description": "Magasin de thé aux perles",
+        "name": "OliMy Bubble Tea"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587981,
+          46.2284776
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9110141051",
+      "properties": {
+        "@id": "node/9110141051",
+        "addr:city": "Sion",
+        "addr:housenumber": "14-20",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "fast_food",
+        "branch": "Sion Métropole",
+        "brand": "Migros Take Away",
+        "brand:wikidata": "Q111826610",
+        "cuisine": "international",
+        "name": "Migros Take Away",
+        "opening_hours": "Mo-Th 08:00-18:30; Fr 08:00-20:00; Sa 08:00-17:00; Su, PH off",
+        "operator": "Coopérative Migros Valais",
+        "phone": "+41 27 720 68 20",
+        "takeaway": "only"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3563528,
+          46.2287041
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9127157379",
+      "properties": {
+        "@id": "node/9127157379",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de l'Envol",
+        "description": "La Forme Au Féminin",
+        "leisure": "fitness_centre",
+        "name": "GestFormLady.Fit",
+        "opening_hours": "PH,Mo-Su 06:30-19:30",
+        "phone": "+41 27 481 52 57",
+        "website": "https://gestformlady.fit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.346011,
+          46.2268622
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9132358048",
+      "properties": {
+        "@id": "node/9132358048",
+        "addr:city": "Sion",
+        "addr:housenumber": "65",
+        "addr:postcode": "1950",
+        "addr:street": "Route d'Aproz",
+        "amenity": "restaurant",
+        "bar": "yes",
+        "brewery": "yes",
+        "cuisine": "pizza;regional;burger;italian;chicken;asian;french;ice_cream;international;seafood",
+        "name": "Twin Fin",
+        "outdoor_seating": "yes",
+        "phone": "+4127 564 10 64",
+        "smoking": "outside",
+        "website": "https://twin-fin.ch/",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3231368,
+          46.2136938
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9192288798",
+      "properties": {
+        "@id": "node/9192288798",
+        "addr:city": "Sion",
+        "addr:housenumber": "12",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Casernes",
+        "amenity": "restaurant",
+        "name": "Pavillon des sports",
+        "opening_hours": "Mo-Th 06:00-23:00; Fr 06:00-01:00; Sa 08:30-01:00; Su 08:30-23:00",
+        "phone": "+41 27 203 69 69",
+        "website": "https://www.pavillondessports.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3728533,
+          46.2278341
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9192390228",
+      "properties": {
+        "@id": "node/9192390228",
+        "addr:city": "Sion",
+        "addr:housenumber": "18",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Casernes",
+        "amenity": "restaurant",
+        "cuisine": "chinese",
+        "name": "Windows Fai Fast Food",
+        "opening_hours": "Mo-Sa 11:00-14:00, 17:00-22:00",
+        "phone": "+41 27 203 02 41",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3735131,
+          46.2277749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9193434925",
+      "properties": {
+        "@id": "node/9193434925",
+        "addr:city": "Sion",
+        "addr:housenumber": "15",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Casernes",
+        "amenity": "cafe",
+        "name": "Le Boléro",
+        "opening_hours": "Mo-Fr 09:00-00:00; Sa 09:00-01:00",
+        "phone": "+41 27 203 34 29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3734571,
+          46.2280651
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9205491097",
+      "properties": {
+        "@id": "node/9205491097",
+        "addr:city": "Sion",
+        "addr:housenumber": "25",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de Tourbillon",
+        "amenity": "restaurant",
+        "branch": "Sion",
+        "cuisine": "pizza",
+        "delivery": "yes",
+        "diet:gluten_free": "yes",
+        "diet:vegan": "yes",
+        "indoor_seating": "yes",
+        "name": "10'dieci",
+        "opening_hours": "Mo-Th 11:00-13:30,17:00-22:00; Fr-Sa 11:00-13:30,17:00-23:00; Su 11:00-22:00",
+        "phone": "+41 27 470 10 10",
+        "takeaway": "yes",
+        "website": "https://dieci.ch/fr/livraison-pizza-sion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3631208,
+          46.229202
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9205492587",
+      "properties": {
+        "@id": "node/9205492587",
+        "addr:city": "Sion",
+        "addr:housenumber": "22",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Vieux-Collège",
+        "amenity": "theatre",
+        "name": "Le Spot"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3621837,
+          46.2337862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9205494719",
+      "properties": {
+        "@id": "node/9205494719",
+        "addr:city": "Sion",
+        "addr:housenumber": "9",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Vieux-Collège",
+        "amenity": "theatre",
+        "name": "Le Spot"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3616429,
+          46.2335758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9205497668",
+      "properties": {
+        "@id": "node/9205497668",
+        "amenity": "restaurant",
+        "name": "Ferme-Asile",
+        "opening_hours": "Tu-Sa 10:30-00:00; Su 10:30-15:00",
+        "phone": "+41 27 203 21 11",
+        "source": "Website",
+        "toilets:wheelchair": "yes",
+        "website": "http://www.ferme-asile.ch/Home/Restaurant",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3724221,
+          46.2297993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9223499918",
+      "properties": {
+        "@id": "node/9223499918",
+        "addr:housenumber": "10",
+        "addr:street": "Espace des Remparts",
+        "amenity": "restaurant",
+        "name": "Toto Chez Franco",
+        "opening_hours": "Mo-Sa 09:00-00:00, 10:00-00:00; Su 10:00-00:00",
+        "phone": "+41 27 322 94 33"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596933,
+          46.2315891
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9241439216",
+      "properties": {
+        "@id": "node/9241439216",
+        "addr:housenumber": "21",
+        "addr:street": "Rue du Rhône",
+        "amenity": "cafe",
+        "name": "Udrisard Café",
+        "opening_hours": "Mo, Th 10:30-15:00, 17:30-00:00; Fr-Su 10:00-15:30, 17:30-00:00",
+        "phone": "+41273222544"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3613885,
+          46.2322884
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9257706150",
+      "properties": {
+        "@id": "node/9257706150",
+        "addr:city": "Sion",
+        "addr:housenumber": "6",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "cafe",
+        "indoor_seating": "yes",
+        "name": "Café Bar Cherika",
+        "opening_hours": "Mo-Fr 08:00-18:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 02 16"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3598341,
+          46.2329208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9270076507",
+      "properties": {
+        "@id": "node/9270076507",
+        "addr:housenumber": "10",
+        "addr:street": "Rue du Grand Pont",
+        "amenity": "restaurant",
+        "description": "Recettes d'Afrique et d'ailleurs",
+        "name": "Délices",
+        "phone": "+41 27 322 98 29",
+        "website": "https://www.restaurantdesdelices.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3608857,
+          46.2337051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9270099197",
+      "properties": {
+        "@id": "node/9270099197",
+        "addr:housenumber": "4",
+        "addr:street": "Rue de Conthey",
+        "amenity": "restaurant",
+        "description": "Restaurant japonais",
+        "indoor_seating": "yes",
+        "name": "Le 505 alt.",
+        "opening_hours": "Tu-Sa 11:30-14:00, 18:30-23:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 565 14 16",
+        "website": "https://www.yaki-restobar.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3602438,
+          46.2335862
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9270570626",
+      "properties": {
+        "@id": "node/9270570626",
+        "addr:city": "Sion",
+        "addr:housenumber": "12",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Conthey",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Café de Paris",
+        "opening_hours": "Mo-Sa 11:30-15:30,18:00-23:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 65 70"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596842,
+          46.2333068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9271224943",
+      "properties": {
+        "@id": "node/9271224943",
+        "addr:housenumber": "33",
+        "addr:street": "Rue du Vieux Village",
+        "amenity": "restaurant",
+        "name": "Aux Dix Vins",
+        "opening_hours": "Tu-Th 10:00-22:30; Fr, Sa 10:00-00:00",
+        "phone": "+41 27 565 30 38",
+        "website": "https://auxdixvins.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4039375,
+          46.2315538
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9271238429",
+      "properties": {
+        "@id": "node/9271238429",
+        "addr:housenumber": "14",
+        "addr:street": "Rue du Vieux Village",
+        "amenity": "cafe",
+        "name": "Les Arcades",
+        "opening_hours": "Mo-Su 08:00-23:00",
+        "phone": "+41 27 203 13 85"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4036101,
+          46.2304765
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9277756020",
+      "properties": {
+        "@id": "node/9277756020",
+        "addr:city": "Sion",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Vergers",
+        "amenity": "cafe",
+        "name": "Salon de Thé Clémentine",
+        "opening_hours": "Mo-Fr 06:00-18:30; Sa 07:00-12:00"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3578976,
+          46.2313131
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9282689375",
+      "properties": {
+        "@id": "node/9282689375",
+        "addr:city": "Sion",
+        "addr:housenumber": "35",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "restaurant",
+        "name": "Les Voisins & Co",
+        "phone": "+41 78 257 02 55"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3604386,
+          46.2354624
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9310952133",
+      "properties": {
+        "@id": "node/9310952133",
+        "addr:housenumber": "5",
+        "addr:street": "Rte des Ronquos",
+        "amenity": "restaurant",
+        "cuisine": "portuguese",
+        "name": "O Pescador",
+        "opening_hours": "Mo-Th 11:00-14:00, 17:00-00:00; Fr-Su 11:00-00:00",
+        "phone": "+41 27 322 99 81"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.366856,
+          46.2267191
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9342954671",
+      "properties": {
+        "@id": "node/9342954671",
+        "addr:city": "Sion",
+        "addr:housenumber": "32",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Loèche",
+        "amenity": "cafe",
+        "check_date": "2025-02-26",
+        "name": "Réservoir",
+        "opening_hours": "Mo-Fr 06:00-23:00; Sa 07:00-23:00",
+        "phone": "+41 27 322 32 57"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3641498,
+          46.2383422
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9344245501",
+      "properties": {
+        "@id": "node/9344245501",
+        "addr:city": "Sion",
+        "addr:housenumber": "23",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de la Porte-Neuve",
+        "amenity": "restaurant",
+        "cuisine": "traditional;italian",
+        "name": "Chez Paolo",
+        "opening_hours": "Tu 10:30-14:30; We-Sa 10:30-14:30,18:30-23:00",
+        "phone": "+41 27 3220008"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3606179,
+          46.2320653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9344272838",
+      "properties": {
+        "@id": "node/9344272838",
+        "addr:city": "Sion",
+        "addr:housenumber": "18",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "restaurant",
+        "name": "Nobilis",
+        "opening_hours": "Mo-Fr 10:30-23:00",
+        "phone": "+41 27 322 36 85",
+        "website": "https://ecole-nobilis.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3586977,
+          46.2296964
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9444660826",
+      "properties": {
+        "@id": "node/9444660826",
+        "addr:city": "Sion",
+        "addr:housenumber": "15",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "fast_food",
+        "cuisine": "bubble_tea;hawaiian",
+        "description": "Hawaiian street food",
+        "drive_through": "no",
+        "name": "Maui & Me",
+        "opening_hours": "Mo-Fr 11:30-19:00; Sa 12:00-17:00",
+        "website": "https://www.facebook.com/maui.and.me.company/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3579833,
+          46.2294856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9444743714",
+      "properties": {
+        "@id": "node/9444743714",
+        "addr:city": "Sion",
+        "addr:housenumber": "15",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "cuisine": "pasta",
+        "name": "Pasta Connection",
+        "opening_hours": "Mo-We 09:00-14:00; Th,Fr 09:00-14:00,18:00-20:15; Su 18:00-20:15",
+        "phone": "+41 27 322 22 52",
+        "website": "https://www.pastaconnection.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3553408,
+          46.2283731
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9449271170",
+      "properties": {
+        "@id": "node/9449271170",
+        "addr:city": "Sion",
+        "addr:housenumber": "13",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "fast_food",
+        "check_date": "2025-02-26",
+        "cuisine": "tacos;pizza;kebab",
+        "delivery": "yes",
+        "name": "Take Tacos",
+        "phone": "+41 27 304 41 22",
+        "website": "https://www.instagram.com/take_tacos_sion/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3556352,
+          46.2283283
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9450143805",
+      "properties": {
+        "@id": "node/9450143805",
+        "addr:city": "Sion",
+        "addr:housenumber": "13",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Grand-Pont",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "La Croix Fédérale",
+        "opening_hours": "Tu-Sa 10:00-23:00; Fr 09:00-23:00; Su 10:00-15:00",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 322 16 95",
+        "website": "https://croix-federale.business.site/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603102,
+          46.234087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9450670501",
+      "properties": {
+        "@id": "node/9450670501",
+        "addr:city": "Sion",
+        "addr:housenumber": "19",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Loèche",
+        "amenity": "arts_centre",
+        "name": "RLC Totem",
+        "website": "https://www.rlcsion.ch/totem"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3626851,
+          46.2381433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9455553453",
+      "properties": {
+        "@id": "node/9455553453",
+        "addr:city": "Sion",
+        "addr:housenumber": "4",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "fast_food",
+        "name": "Runder",
+        "opening_hours": "Mo-Th 10:00-14:00,17:00-21:00; Fr,Sa 10:00-14:00,17:00-22:00",
+        "phone": "+41 78 666 12 89",
+        "website": "https://fr.runder.ch/storesion"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3593086,
+          46.2283993
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9515940165",
+      "properties": {
+        "@id": "node/9515940165",
+        "addr:city": "Sion",
+        "addr:housenumber": "38",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Scex",
+        "amenity": "restaurant",
+        "name": "Brasserie Roches Brunes",
+        "opening_hours": "Mo-Fr 11:30-13:00,18:30-21:30"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3682903,
+          46.2322811
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9584832648",
+      "properties": {
+        "@id": "node/9584832648",
+        "addr:city": "Sion",
+        "addr:housenumber": "5",
+        "addr:postcode": "1950",
+        "addr:street": "Chemin du Lazaret",
+        "name": "Zenhäusern",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3696102,
+          46.2214308
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9584837361",
+      "properties": {
+        "@id": "node/9584837361",
+        "amenity": "restaurant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3633709,
+          46.2272803
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9602756995",
+      "properties": {
+        "@id": "node/9602756995",
+        "addr:city": "Sion",
+        "addr:postcode": "1950",
+        "addr:street": "Route de l'Aéroport",
+        "amenity": "restaurant",
+        "cuisine": "regional",
+        "name": "Restaurant de l'Aéroport",
+        "opening_hours": "Su-We 09:30-17:30; Th-Sa 09:30-23:00",
+        "phone": "+41 27 322 00 71",
+        "website": "https://www.restaurant-aeroport.ch",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3381408,
+          46.2226758
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9779461438",
+      "properties": {
+        "@id": "node/9779461438",
+        "amenity": "cafe",
+        "name": "Le Flaurence",
+        "payment:coins": "yes",
+        "payment:contactless": "no",
+        "payment:credit_cards": "no",
+        "payment:cryptocurrencies": "no",
+        "payment:debit_cards": "no",
+        "payment:electronic_purses": "no",
+        "payment:notes": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596382,
+          46.2304883
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9959164750",
+      "properties": {
+        "@id": "node/9959164750",
+        "amenity": "cafe",
+        "name": "Buvette L'Entre Deux"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3644541,
+          46.234856
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10020696787",
+      "properties": {
+        "@id": "node/10020696787",
+        "amenity": "cafe",
+        "name": "Le Belém"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3591309,
+          46.2313868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10020757568",
+      "properties": {
+        "@id": "node/10020757568",
+        "addr:city": "Sion",
+        "addr:housenumber": "8",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de la Dent-Blanche",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "name": "Izakaya",
+        "opening_hours": "Mo 11:00-13:30; Tu-Fr 10:00-14:00",
+        "phone": "+41 27 323 73 73",
+        "website": "http://www.japongourmand.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3588701,
+          46.2316051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10613555067",
+      "properties": {
+        "@id": "node/10613555067",
+        "leisure": "fitness_centre",
+        "name": "No Time"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3536634,
+          46.2305123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/10691229820",
+      "properties": {
+        "@id": "node/10691229820",
+        "addr:city": "Sion",
+        "addr:housenumber": "24",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de France",
+        "amenity": "restaurant",
+        "cuisine": "italian;pizza",
+        "name": "Opéra",
+        "opening_hours": "Mo-Th 07:30-23:00; Fr 07:30-24:00; Sa 10:00-24:00; Su 10:00-23:00",
+        "phone": "+41 27 322 34 34",
+        "website": "https://opera-sion.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3544411,
+          46.2287998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11134222449",
+      "properties": {
+        "@id": "node/11134222449",
+        "addr:housenumber": "49a",
+        "addr:street": "Rue de Lausanne",
+        "amenity": "restaurant",
+        "name": "Happy Bowl Sion",
+        "opening_hours": "Mo-Su 11:00-14:00, 18:00-21:00",
+        "phone": "+41 27 565 10 61",
+        "website": "https://happybowlsion.ch/fr/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3542359,
+          46.2308923
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11188332563",
+      "properties": {
+        "@id": "node/11188332563",
+        "name": "Le Fournil de Melchior",
+        "opening_hours": "Mo-Fr 06:30-18:30; Sa 07:30-18:00",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596087,
+          46.2316621
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11300301072",
+      "properties": {
+        "@id": "node/11300301072",
+        "addr:housenumber": "45",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de la Dixence",
+        "name": "The Bakery",
+        "opening_hours": "Tu-Sa 07:00-14:00",
+        "phone": "+41 27 565 12 68",
+        "shop": "bakery",
+        "website": "https://the-bakery.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3677082,
+          46.2293753
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11884643969",
+      "properties": {
+        "@id": "node/11884643969",
+        "addr:housenumber": "9",
+        "addr:street": "Rue de la Porte-Neuve",
+        "amenity": "restaurant",
+        "cuisine": "thai",
+        "name": "Chang Thai Noi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3606043,
+          46.2325741
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12041587437",
+      "properties": {
+        "@id": "node/12041587437",
+        "amenity": "restaurant",
+        "cuisine": "spanish",
+        "name": "Centre Gallego",
+        "opening_hours": "Fr-Su 10:00-23:00",
+        "phone": "+41 27 323 86 31"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587723,
+          46.2369284
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12468562204",
+      "properties": {
+        "@id": "node/12468562204",
+        "addr:city": "Bramois",
+        "addr:housenumber": "1",
+        "addr:postcode": "1967",
+        "addr:street": "Chemin de Longeborgne",
+        "amenity": "cafe",
+        "name": "Les Pélerins",
+        "outdoor_seating": "yes",
+        "phone": "+41 27 203 76 80"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4060147,
+          46.2284083
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12609980663",
+      "properties": {
+        "@id": "node/12609980663",
+        "addr:city": "Sion",
+        "addr:housenumber": "99",
+        "addr:postcode": "1950",
+        "addr:street": "Rte du Sanetsch",
+        "amenity": "restaurant",
+        "name": "Relais du Mont d'Orge",
+        "phone": "+41273953346",
+        "website": "https://www.ricou.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3400873,
+          46.2347241
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12613233247",
+      "properties": {
+        "@id": "node/12613233247",
+        "addr:city": "Sion",
+        "addr:housenumber": "33",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Scex",
+        "amenity": "restaurant",
+        "name": "Damien Germaniers",
+        "website": "https://damiengermanier.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3659769,
+          46.232576
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630184929",
+      "properties": {
+        "@id": "node/12630184929",
+        "name": "Grand Pont",
+        "tourism": "gallery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3604586,
+          46.2332872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273480",
+      "properties": {
+        "@id": "node/12630273480",
+        "leisure": "fitness_station",
+        "ref": "8",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3300636,
+          46.2302517
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273481",
+      "properties": {
+        "@id": "node/12630273481",
+        "leisure": "fitness_station",
+        "ref": "6",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3290609,
+          46.2301156
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273482",
+      "properties": {
+        "@id": "node/12630273482",
+        "leisure": "fitness_station",
+        "ref": "10",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3325559,
+          46.2306022
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273483",
+      "properties": {
+        "@id": "node/12630273483",
+        "leisure": "fitness_station",
+        "ref": "11",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3327628,
+          46.2308446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273485",
+      "properties": {
+        "@id": "node/12630273485",
+        "leisure": "fitness_station",
+        "ref": "7",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3287468,
+          46.2297846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630273486",
+      "properties": {
+        "@id": "node/12630273486",
+        "leisure": "fitness_station",
+        "ref": "9",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3317491,
+          46.2304087
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277849",
+      "properties": {
+        "@id": "node/12630277849",
+        "leisure": "fitness_station",
+        "ref": "5",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3290978,
+          46.2305289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277852",
+      "properties": {
+        "@id": "node/12630277852",
+        "leisure": "fitness_station",
+        "ref": "1",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3343402,
+          46.2323116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277853",
+      "properties": {
+        "@id": "node/12630277853",
+        "leisure": "fitness_station",
+        "ref": "3",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3315658,
+          46.2316304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277855",
+      "properties": {
+        "@id": "node/12630277855",
+        "leisure": "fitness_station",
+        "ref": "2",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3325464,
+          46.2318903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277856",
+      "properties": {
+        "@id": "node/12630277856",
+        "leisure": "fitness_station",
+        "ref": "4",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.328747,
+          46.2304439
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630277859",
+      "properties": {
+        "@id": "node/12630277859",
+        "leisure": "fitness_station",
+        "ref": "15",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3402235,
+          46.2333668
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630315100",
+      "properties": {
+        "@id": "node/12630315100",
+        "leisure": "fitness_station",
+        "ref": "12",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3343916,
+          46.2309957
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630328925",
+      "properties": {
+        "@id": "node/12630328925",
+        "leisure": "fitness_station",
+        "ref": "13",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3362747,
+          46.2310278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630356124",
+      "properties": {
+        "@id": "node/12630356124",
+        "leisure": "fitness_station",
+        "ref": "14",
+        "sport": "fitness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3377597,
+          46.2316288
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13021242985",
+      "properties": {
+        "@id": "node/13021242985",
+        "indoor_seating": "yes",
+        "name": "Au pain perdu",
+        "opening_hours": "Mo-Fr 06:30-18:30",
+        "outdoor_seating": "yes",
+        "shop": "bakery"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3584258,
+          46.229034
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13124531865",
+      "properties": {
+        "@id": "node/13124531865",
+        "amenity": "fast_food",
+        "cuisine": "kebab",
+        "drive_through": "no",
+        "name": "Chez Aladdin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3591333,
+          46.2292159
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13124531866",
+      "properties": {
+        "@id": "node/13124531866",
+        "amenity": "restaurant",
+        "contact:email": "info@asiagoodsion.ch",
+        "contact:phone": "+41 78 268 79 71",
+        "contact:website": "https://asiagoodsion.ch",
+        "cuisine": "asian",
+        "name": "Asia Good",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3741908,
+          46.2286491
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13152390869",
+      "properties": {
+        "@id": "node/13152390869",
+        "amenity": "fast_food",
+        "cuisine": "bagel",
+        "name": "Le Troquet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3593511,
+          46.23226
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13158599005",
+      "properties": {
+        "@id": "node/13158599005",
+        "addr:city": "Sion",
+        "addr:country": "CH",
+        "addr:housenumber": "9",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de la Gare",
+        "amenity": "restaurant",
+        "contact:instagram": "https://www.instagram.com/cheeky.boys_",
+        "cuisine": "crepe",
+        "name": "Cheeky Boys",
+        "opening_hours": "Mo,Tu 11:00-17:30; We-Sa 11:00-21:30",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.358743,
+          46.2288768
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13328252102",
+      "properties": {
+        "@id": "node/13328252102",
+        "addr:housenumber": "21",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de l'Industrie",
+        "name": "Centre pédagogique pour la prévention en cas de séismes (CPPS)",
+        "tourism": "museum",
+        "website": "https://www.cpps-vs.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3633186,
+          46.2272652
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13418458901",
+      "properties": {
+        "@id": "node/13418458901",
+        "addr:housenumber": "20",
+        "addr:postcode": "1958",
+        "addr:street": "Rue du Pont",
+        "name": "Alphonse Pellet SA",
+        "opening_hours": "Mo-Su 06:00-20:00",
+        "phone": "+4127 203 22 34",
+        "shop": "bakery",
+        "website": "https://www.facebook.com/Bar-Caf%C3%A9-LEcluse-Boulangerie-Pellet-SA-1413523755536023/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4165598,
+          46.2535438
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13720473605",
+      "properties": {
+        "@id": "node/13720473605",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Odyssées",
+        "indoor_seating": "yes",
+        "name": "aemē",
+        "opening_hours": "Mo-Fr 07:00-17:00; Sa-Su 08:30-18:30",
+        "outdoor_seating": "yes",
+        "shop": "bakery",
+        "website": "https://www.aeme.cafe/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.361205,
+          46.2282188
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13720477802",
+      "properties": {
+        "@id": "node/13720477802",
+        "addr:housenumber": "7",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Sémaphores",
+        "amenity": "fast_food",
+        "name": "Streat mood",
+        "opening_hours": "Mo-Su 11:00-13:30, 18:00-22:00",
+        "self_service": "yes",
+        "website": "https://streatmood.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.361107,
+          46.228072
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13720477804",
+      "properties": {
+        "@id": "node/13720477804",
+        "addr:housenumber": "14",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Sémaphores",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Dix-neuf 09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3616835,
+          46.2280344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13720483601",
+      "properties": {
+        "@id": "node/13720483601",
+        "addr:housenumber": "14",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Sémaphores",
+        "amenity": "restaurant",
+        "cuisine": "italian",
+        "name": "Dix-neuf 09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3616835,
+          46.2280344
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13720483902",
+      "properties": {
+        "@id": "node/13720483902",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Odyssées",
+        "amenity": "restaurant",
+        "indoor_seating": "yes",
+        "name": "Umamido Ramen",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3608691,
+          46.2283255
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13830776335",
+      "properties": {
+        "@id": "node/13830776335",
+        "amenity": "restaurant",
+        "cuisine": "japanese",
+        "indoor_seating": "yes",
+        "name": "Coucou Sushi",
+        "outdoor_seating": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3605389,
+          46.2280689
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13830776336",
+      "properties": {
+        "@id": "node/13830776336",
+        "amenity": "cafe",
+        "indoor_seating": "yes",
+        "name": "Ma Che Bontá",
+        "opening_hours": "We-Mo 08:30-18:00",
+        "outdoor_seating": "yes",
+        "takeaway": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3610967,
+          46.2282046
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13835470474",
+      "properties": {
+        "@id": "node/13835470474",
+        "amenity": "cafe",
+        "name": "7grams"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.384105,
+          46.2315639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13935462903",
+      "properties": {
+        "@id": "node/13935462903",
+        "addr:housenumber": "96",
+        "addr:street": "Rue du Chemin-de-Fer",
+        "amenity": "restaurant",
+        "name:fr": "Pizzeria"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4135817,
+          46.2496761
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14140438470",
+      "properties": {
+        "@id": "node/14140438470",
+        "amenity": "restaurant",
+        "cuisine": "sushi",
+        "indoor_seating": "yes",
+        "level": "0",
+        "name": "Kaixin Sushi",
+        "outdoor_seating": "yes",
+        "phone": "+41273041998",
+        "takeaway": "yes",
+        "website": "https://www.kaixin-sushi2.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3627293,
+          46.2325441
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14140438474",
+      "properties": {
+        "@id": "node/14140438474",
+        "leisure": "fitness_centre",
+        "phone": "+41 27 3235317",
+        "sport": "yoga"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3630658,
+          46.2326743
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14256296801",
+      "properties": {
+        "@id": "node/14256296801",
+        "addr:city": "Sion",
+        "addr:housenumber": "44",
+        "addr:postcode": "1950",
+        "addr:street": "Route de Vissigen",
+        "amenity": "restaurant",
+        "check_date": "2026-10-06",
+        "check_date:opening_hours": "2026-10-06",
+        "contact:facebook": "https://www.facebook.com/digregoriosion/",
+        "contact:instagram": "digregoriorestaurantpizzeria",
+        "cuisine": "italian;pizza",
+        "level": "0",
+        "name": "Digregorio",
+        "opening_hours": "Tu-Fr 11:00-15:00, 18:00-22:00, Su 11:00-15:00",
+        "phone": "+41 27 203 37 96"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3713485,
+          46.233121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14276914715",
+      "properties": {
+        "@id": "node/14276914715",
+        "addr:housenumber": "4",
+        "addr:street": "Place de la Gare",
+        "amenity": "fast_food",
+        "brand": "Burger King",
+        "brand:wikidata": "Q177054",
+        "check_date": "2026-11-02",
+        "check_date:opening_hours": "2026-11-02",
+        "cuisine": "burger",
+        "name": "Burger King",
+        "opening_hours": "Su-Th 11:00-00:00; Fr-Sa 11:00-01:00",
+        "takeaway": "yes",
+        "website:menu": "https://bk.com/menu"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3599515,
+          46.2278468
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14377529216",
+      "properties": {
+        "@id": "node/14377529216",
+        "addr:city": "Sion",
+        "addr:postcode": "1950",
+        "addr:street": "Rue des Châteaux",
+        "amenity": "cafe",
+        "name": "Café de Valère",
+        "phone": "+41 27 606 47 13",
+        "website": "https://cafedevalere.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3642098,
+          46.2339157
+        ]
+      }
+    }
+  ]
+}

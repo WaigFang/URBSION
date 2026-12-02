@@ -1,0 +1,749 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-29T22:22:36Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/9050334",
+      "properties": {
+        "@id": "relation/9050334",
+        "addr:city": "Sion",
+        "addr:housenumber": "1",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue du Petit-Chasseur",
+        "amenity": "school",
+        "name": "Lycée-Collège de la Planta",
+        "school:CH:fr": "Gymnase",
+        "type": "multipolygon",
+        "website": "https://lcplanta.ch/",
+        "wikidata": "Q3268545",
+        "wikipedia": "fr:Lycée-collège de la Planta",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3561365,
+          46.2339954
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/223035767",
+      "properties": {
+        "@id": "way/223035767",
+        "amenity": "social_facility",
+        "building": "yes",
+        "name": "Le Glarier",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior",
+        "wheelchair": "yes",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3582753,
+          46.2347419
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/224262485",
+      "properties": {
+        "@id": "way/224262485",
+        "amenity": "school",
+        "check_date": "2025-07-05",
+        "name": "École primaire du Sacré-Coeur",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3627102,
+          46.2302542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/236899360",
+      "properties": {
+        "@id": "way/236899360",
+        "amenity": "clinic",
+        "building": "hospital",
+        "building:levels": "3",
+        "healthcare": "rehabilitation",
+        "name": "Clinique romande de réadaptation Sion",
+        "opening_hours": "PH,Mo-Su 06:30-23:00",
+        "operator": "CRR SuvaCare",
+        "phone": "+41 27 603 30 30",
+        "website": "https://www.crr-suva.ch/clinique-readaptation/bienvenue-sion-2.html",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3886624,
+          46.2357511
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/246163438",
+      "properties": {
+        "@id": "way/246163438",
+        "amenity": "school",
+        "check_date": "2024-09-30",
+        "name": "Saint-Guérin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.35071,
+          46.2318051
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/265227146",
+      "properties": {
+        "@id": "way/265227146",
+        "amenity": "social_facility",
+        "building": "yes",
+        "name": "EMS Gravelone",
+        "phone": "+41 27 324 85 00",
+        "social_facility": "nursing_home",
+        "social_facility:for": "senior",
+        "source": "Bing 2014",
+        "website": "http://www.emsgravelone.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.346343,
+          46.2325797
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/335490255",
+      "properties": {
+        "@id": "way/335490255",
+        "addr:city": "Sion",
+        "addr:housenumber": "80",
+        "addr:postcode": "1951",
+        "addr:street": "Avenue du Grand-Champsec",
+        "amenity": "hospital",
+        "emergency": "yes",
+        "healthcare": "hospital",
+        "name": "Hôpital de Sion",
+        "name:de": "Spital Sitten",
+        "name:fr": "Hôpital de Sion",
+        "toilets:wheelchair": "yes",
+        "website": "https://www.hopitalduvalais.ch/fr/lhopital-du-valais/sites/sion.html",
+        "wheelchair": "yes",
+        "wikidata": "Q3145292",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3869208,
+          46.23534
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/648133462",
+      "properties": {
+        "@id": "way/648133462",
+        "amenity": "school",
+        "name": "Ecole de Bramois",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4004939,
+          46.231379
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692250615",
+      "properties": {
+        "@id": "way/692250615",
+        "amenity": "school",
+        "name": "Ecole de Châteauneuf",
+        "operator": "Ville de Sion",
+        "survey:date": "2024-09-29",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3285214,
+          46.2229658
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/899617838",
+      "properties": {
+        "@id": "way/899617838",
+        "amenity": "school",
+        "fixme": "Contours à vérifier",
+        "name": "Centre Scolaire de Gravelone",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.35626,
+          46.2361329
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/996685269",
+      "properties": {
+        "@id": "way/996685269",
+        "amenity": "hospital",
+        "healthcare": "hospital",
+        "name": "Clinique romande de réadaptation Sion",
+        "operator": "CRR SuvaCare",
+        "operator:type": "private",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3888534,
+          46.2362816
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/996685270",
+      "properties": {
+        "@id": "way/996685270",
+        "amenity": "clinic",
+        "building": "yes",
+        "healthcare": "clinic",
+        "layer": "1",
+        "name": "Clinique romande de réadaptation Sion",
+        "operator": "CRR SuvaCare",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.388254,
+          46.2366052
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1000726313",
+      "properties": {
+        "@id": "way/1000726313",
+        "amenity": "school",
+        "isced:level": "3",
+        "name": "Lycée-Collège Ella Maillart",
+        "school:CH:fr": "Gymnase",
+        "website": "https://lcellamaillart.ch/",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3726832,
+          46.2289844
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1024959989",
+      "properties": {
+        "@id": "way/1024959989",
+        "amenity": "school",
+        "name": "Ecole primaire de Platta",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3662856,
+          46.2401045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1027880931",
+      "properties": {
+        "@id": "way/1027880931",
+        "amenity": "school",
+        "name": "Ecole primaire de Pont-de-la-Morge",
+        "operator": "Ville de Sion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3139085,
+          46.2233845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1052251561",
+      "properties": {
+        "@id": "way/1052251561",
+        "amenity": "school",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4012489,
+          46.232514
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/1089558717",
+      "properties": {
+        "@id": "node/1089558717",
+        "amenity": "school",
+        "name": "École des Métiers du Valais (EMVs)",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3500796,
+          46.2249579
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1205688096",
+      "properties": {
+        "@id": "way/1205688096",
+        "amenity": "school",
+        "name": "Centre scolaire des Collines",
+        "operator": "Ville de Sion",
+        "operator:type": "primaire",
+        "phone": "+41 27 324 13 51",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3531612,
+          46.2315292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1205688099",
+      "properties": {
+        "@id": "way/1205688099",
+        "addr:postcode": "1950",
+        "amenity": "school",
+        "name": "Cycle d'orientation des Collines",
+        "operator": "Ville de Sion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3538839,
+          46.2317888
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1570013459",
+      "properties": {
+        "@id": "way/1570013459",
+        "amenity": "school",
+        "education": "school",
+        "isced:level": "0;1",
+        "name": "École primaire de Champsec",
+        "operator": "Ville de Sion",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3784827,
+          46.2299589
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1570013462",
+      "properties": {
+        "@id": "way/1570013462",
+        "amenity": "school",
+        "education": "school",
+        "name": "École de la Bruyère",
+        "operator": "Ville de Sion",
+        "operator:type": "public",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3826173,
+          46.2289287
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835404899",
+      "properties": {
+        "@id": "node/2835404899",
+        "amenity": "childcare",
+        "name": "Crèche garderie municipale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3569043,
+          46.229749
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4908689227",
+      "properties": {
+        "@id": "node/4908689227",
+        "amenity": "school",
+        "name": "EPASC-Châteauneuf",
+        "name:fr": "EPASC-Châteauneuf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3063405,
+          46.2167068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4908689228",
+      "properties": {
+        "@id": "node/4908689228",
+        "amenity": "school",
+        "name": "École d'agriculture du Valais",
+        "name:fr": "École d'agriculture du Valais"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.307019,
+          46.2170704
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9031995257",
+      "properties": {
+        "@id": "node/9031995257",
+        "amenity": "school",
+        "check_date": "2024-10-01",
+        "name": "Tecbat"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3417132,
+          46.2243032
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9048158052",
+      "properties": {
+        "@id": "node/9048158052",
+        "amenity": "childcare",
+        "name": "Graine de Curieux"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3567983,
+          46.228893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9048323039",
+      "properties": {
+        "@id": "node/9048323039",
+        "addr:city": "Sion",
+        "addr:housenumber": "26",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de St-Guérin",
+        "amenity": "school",
+        "name": "Ecole Montani",
+        "website": "https://www.buissonnets-montani.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3490643,
+          46.2280535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9055278685",
+      "properties": {
+        "@id": "node/9055278685",
+        "addr:city": "Sion",
+        "addr:housenumber": "127",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue Maurice-Troillet",
+        "amenity": "childcare",
+        "name": "Milou",
+        "operator": "ASLAE",
+        "operator:type": "private",
+        "phone": "+41273233875",
+        "website": "https://www.aslae.ch/fr/lieux/uape/la-cartouche/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3314981,
+          46.2228872
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9055671189",
+      "properties": {
+        "@id": "node/9055671189",
+        "addr:city": "Sion",
+        "addr:housenumber": "111",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue Maurice-Troillet",
+        "amenity": "childcare",
+        "check_date": "2024-09-29",
+        "name": "Crèche Les P'tits Furets"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3324456,
+          46.2237354
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9093572553",
+      "properties": {
+        "@id": "node/9093572553",
+        "addr:city": "Sion",
+        "addr:housenumber": "15",
+        "addr:postcode": "1950",
+        "addr:street": "Rue du Pré-Fleuri",
+        "amenity": "social_facility",
+        "description": "La structure d’accueil La Maisonnée s’adresse à des femmes majeures avec enfants, en difficulté sociale, psychique et/ou financière.",
+        "name": "La Maisonnée",
+        "phone": "+41 77 522 85 64",
+        "social_facility": "shelter",
+        "social_facility:for": "women"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3564736,
+          46.2298352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9101920580",
+      "properties": {
+        "@id": "node/9101920580",
+        "amenity": "childcare"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3644764,
+          46.2293653
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9376929327",
+      "properties": {
+        "@id": "node/9376929327",
+        "addr:city": "Sion",
+        "addr:housenumber": "3",
+        "addr:postcode": "1950",
+        "addr:street": "Rue de Gravelone",
+        "amenity": "social_facility",
+        "name": "Cité Printemps",
+        "phone": "+41 27 329 00 60",
+        "social_facility": "shelter",
+        "social_facility:for": "juvenile",
+        "website": "http://cite-printemps.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3577808,
+          46.2355292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9566025272",
+      "properties": {
+        "@id": "node/9566025272",
+        "addr:housenumber": "86",
+        "addr:street": "Avenue du Grand-Champsec",
+        "amenity": "clinic",
+        "healthcare:speciality": "gynaecology",
+        "name": "Policlinique de gynécologie-obstétrique - Centre du Sein",
+        "phone": "+41 27 603 85 22"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3877625,
+          46.2356963
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/11134227526",
+      "properties": {
+        "@id": "node/11134227526",
+        "addr:housenumber": "10",
+        "addr:street": "Rue des Amandiers",
+        "amenity": "school",
+        "name": "Ecole Ardévaz",
+        "phone": "+41 27 322 78 83",
+        "website": "https://www.ardevaz.com/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3524749,
+          46.2313935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13378972857",
+      "properties": {
+        "@id": "node/13378972857",
+        "addr:city": "Sion",
+        "addr:housenumber": "8",
+        "addr:postcode": "1950",
+        "addr:street": "Chemin du Vieux-Canal",
+        "amenity": "social_facility",
+        "name": "La petite bulle",
+        "opening_hours": "Mo 13:30-17:30; Th 09:30-17:30",
+        "operator": "Association MAM",
+        "operator:type": "association",
+        "phone": "+41 77 427 69 02",
+        "social_facility": "group_home",
+        "social_facility:for": "family",
+        "website": "https://www.lesmams.ch"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3528598,
+          46.2293114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13978512116",
+      "properties": {
+        "@id": "node/13978512116",
+        "amenity": "childcare",
+        "name": "Crèche Pirouette",
+        "website": "https://www.aslae.ch/fr/structures-d-accueil/creches/creche-pirouette/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3720215,
+          46.2322456
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14335419393",
+      "properties": {
+        "@id": "node/14335419393",
+        "amenity": "clinic",
+        "contact:facebook": "https://www.facebook.com/cliniquedevalere/",
+        "contact:linkedin": "https://www.linkedin.com/company/clinique-de-val%C3%A8re/",
+        "email": "info@cliniquevalere.ch",
+        "healthcare": "clinic",
+        "name": "Clinique de Valère",
+        "opening_hours:visitors": "Mo-Su 14:00-18:30",
+        "phone": "+41 27 327 10 10",
+        "website": "https://www.cliniquevalere.ch/"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3569488,
+          46.2303617
+        ]
+      }
+    }
+  ]
+}

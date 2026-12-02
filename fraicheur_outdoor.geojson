@@ -1,0 +1,2100 @@
+{
+  "type": "FeatureCollection",
+  "generator": "overpass-turbo",
+  "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL.",
+  "timestamp": "2026-11-29T22:18:36Z",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "relation/20631354",
+      "properties": {
+        "@id": "relation/20631354",
+        "leisure": "park",
+        "name": "Parc des Anciens Abattoirs",
+        "operator": "Ville de Sion",
+        "operator:type": "government",
+        "type": "multipolygon",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3680005,
+          46.2282971
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/223035755",
+      "properties": {
+        "@id": "way/223035755",
+        "leisure": "park",
+        "name": "Espace des Remparts",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3590186,
+          46.2321448
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/224264582",
+      "properties": {
+        "@id": "way/224264582",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3607253,
+          46.2294424
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/224444955",
+      "properties": {
+        "@id": "way/224444955",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3527894,
+          46.2304817
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232620945",
+      "properties": {
+        "@id": "way/232620945",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3590335,
+          46.2321065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/232620946",
+      "properties": {
+        "@id": "way/232620946",
+        "leisure": "park",
+        "name": "Parc public de la Planta",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3572593,
+          46.2329845
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/239880554",
+      "properties": {
+        "@id": "way/239880554",
+        "leisure": "park",
+        "name": "Square des Mayennets",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3618125,
+          46.2291462
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/239880555",
+      "properties": {
+        "@id": "way/239880555",
+        "leisure": "park",
+        "name": "Square des Mayennets",
+        "surface": "gravel",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3619651,
+          46.2289095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/239882737",
+      "properties": {
+        "@id": "way/239882737",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3688622,
+          46.2331279
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/245089404",
+      "properties": {
+        "@id": "way/245089404",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3580248,
+          46.230122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/245089405",
+      "properties": {
+        "@id": "way/245089405",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3577858,
+          46.2300219
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/263964666",
+      "properties": {
+        "@id": "way/263964666",
+        "access": "no",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3508804,
+          46.2243528
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/274584517",
+      "properties": {
+        "@id": "way/274584517",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3463953,
+          46.2274906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/277421802",
+      "properties": {
+        "@id": "way/277421802",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3460382,
+          46.2281645
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027097",
+      "properties": {
+        "@id": "way/284027097",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3509515,
+          46.2285418
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027098",
+      "properties": {
+        "@id": "way/284027098",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3513175,
+          46.2285554
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027100",
+      "properties": {
+        "@id": "way/284027100",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3517815,
+          46.2285725
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027101",
+      "properties": {
+        "@id": "way/284027101",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3520981,
+          46.2285842
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027102",
+      "properties": {
+        "@id": "way/284027102",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3523043,
+          46.2285919
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027103",
+      "properties": {
+        "@id": "way/284027103",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3526631,
+          46.228605
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027105",
+      "properties": {
+        "@id": "way/284027105",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3531351,
+          46.2286225
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027107",
+      "properties": {
+        "@id": "way/284027107",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.353493,
+          46.2286309
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027110",
+      "properties": {
+        "@id": "way/284027110",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3538025,
+          46.2286242
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284027112",
+      "properties": {
+        "@id": "way/284027112",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3540406,
+          46.2286035
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284029070",
+      "properties": {
+        "@id": "way/284029070",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3465894,
+          46.2279123
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284029071",
+      "properties": {
+        "@id": "way/284029071",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3464573,
+          46.2277371
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/284029072",
+      "properties": {
+        "@id": "way/284029072",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3464711,
+          46.2276404
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/285901037",
+      "properties": {
+        "@id": "way/285901037",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3462661,
+          46.2273479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291543414",
+      "properties": {
+        "@id": "node/291543414",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3401757,
+          46.2334604
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291544013",
+      "properties": {
+        "@id": "node/291544013",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3642064,
+          46.2386417
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/291544663",
+      "properties": {
+        "@id": "node/291544663",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "fixme": "Emplacement à vérifier",
+        "operator": "ville de Sion",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3612494,
+          46.2346175
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/311879295",
+      "properties": {
+        "@id": "way/311879295",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3462386,
+          46.2291646
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314686182",
+      "properties": {
+        "@id": "way/314686182",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3572842,
+          46.2282064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/314686415",
+      "properties": {
+        "@id": "way/314686415",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3548669,
+          46.2286026
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/375109567",
+      "properties": {
+        "@id": "way/375109567",
+        "amenity": "fountain",
+        "name": "Fontaine de la meunière",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3788899,
+          46.2290091
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/490708400",
+      "properties": {
+        "@id": "way/490708400",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3576406,
+          46.2257709
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/547658550",
+      "properties": {
+        "@id": "way/547658550",
+        "leaf_type": "broadleaved",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3734814,
+          46.2334153
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/549514592",
+      "properties": {
+        "@id": "way/549514592",
+        "leisure": "park",
+        "name": "Cour Roger Bonvin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3759341,
+          46.2308252
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/588089131",
+      "properties": {
+        "@id": "way/588089131",
+        "amenity": "fountain",
+        "name": "Fontaine des Kid's",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3606219,
+          46.2294176
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/588089135",
+      "properties": {
+        "@id": "way/588089135",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3628262,
+          46.2322566
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589178519",
+      "properties": {
+        "@id": "way/589178519",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587369,
+          46.233695
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589178520",
+      "properties": {
+        "@id": "way/589178520",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3585628,
+          46.2339542
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589178524",
+      "properties": {
+        "@id": "way/589178524",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3587777,
+          46.2339676
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589178527",
+      "properties": {
+        "@id": "way/589178527",
+        "amenity": "fountain",
+        "name": "Fontaine - Place de la Planta",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3574399,
+          46.2335339
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589178528",
+      "properties": {
+        "@id": "way/589178528",
+        "amenity": "fountain",
+        "name": "Fontaine - Grotte du Salut",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.357553,
+          46.233561
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/589547194",
+      "properties": {
+        "@id": "way/589547194",
+        "leisure": "park",
+        "name": "\"Plage de Sion\"",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3748448,
+          46.2302679
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/692313499",
+      "properties": {
+        "@id": "way/692313499",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.331288,
+          46.21795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/737684635",
+      "properties": {
+        "@id": "way/737684635",
+        "leisure": "park",
+        "name": "Cours Roger Bonvin",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3737598,
+          46.2290912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/786971608",
+      "properties": {
+        "@id": "way/786971608",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3618672,
+          46.234506
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/792093517",
+      "properties": {
+        "@id": "way/792093517",
+        "access": "private",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3549492,
+          46.2337447
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/820434436",
+      "properties": {
+        "@id": "way/820434436",
+        "addr:city": "Sion",
+        "addr:postcode": "1950",
+        "addr:street": "Avenue de Tourbillon",
+        "description": "Il y a des bancs et des espaces fleuri. Entre les voies de chemins de fer et les bancs il y a des arbres. Une fontaine en pierre avec robinet est à disposition.",
+        "dog": "leashed",
+        "leisure": "park",
+        "opening_hours": "24/7",
+        "operator": "Commune de Sion",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3694093,
+          46.2329297
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/833909628",
+      "properties": {
+        "@id": "way/833909628",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3670112,
+          46.2281206
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/869342622",
+      "properties": {
+        "@id": "node/869342622",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4063278,
+          46.2265045
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/937275280",
+      "properties": {
+        "@id": "way/937275280",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3586658,
+          46.2267233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938461609",
+      "properties": {
+        "@id": "way/938461609",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3694785,
+          46.2335991
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938462743",
+      "properties": {
+        "@id": "way/938462743",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3596975,
+          46.2236895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938464013",
+      "properties": {
+        "@id": "way/938464013",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3497475,
+          46.2202082
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938464597",
+      "properties": {
+        "@id": "way/938464597",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.348927,
+          46.2216042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938465183",
+      "properties": {
+        "@id": "way/938465183",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3480089,
+          46.2237121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938574440",
+      "properties": {
+        "@id": "way/938574440",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3546021,
+          46.2288132
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/938574459",
+      "properties": {
+        "@id": "way/938574459",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3510874,
+          46.2294352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/976593742",
+      "properties": {
+        "@id": "way/976593742",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.354133,
+          46.22947
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633293",
+      "properties": {
+        "@id": "way/1008633293",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3553323,
+          46.2313038
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633294",
+      "properties": {
+        "@id": "way/1008633294",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3555524,
+          46.2313809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633296",
+      "properties": {
+        "@id": "way/1008633296",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3549967,
+          46.2312067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633297",
+      "properties": {
+        "@id": "way/1008633297",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3546281,
+          46.2306639
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633298",
+      "properties": {
+        "@id": "way/1008633298",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.354684,
+          46.2305233
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633299",
+      "properties": {
+        "@id": "way/1008633299",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3546133,
+          46.2308596
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1008633300",
+      "properties": {
+        "@id": "way/1008633300",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3545959,
+          46.2310479
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041055370",
+      "properties": {
+        "@id": "way/1041055370",
+        "amenity": "fountain",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3707234,
+          46.2284497
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041696192",
+      "properties": {
+        "@id": "way/1041696192",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3358515,
+          46.223849
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041697476",
+      "properties": {
+        "@id": "way/1041697476",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3404494,
+          46.2267793
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1041981847",
+      "properties": {
+        "@id": "way/1041981847",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3342062,
+          46.2190228
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1045527563",
+      "properties": {
+        "@id": "way/1045527563",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3363655,
+          46.2194067
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1046242116",
+      "properties": {
+        "@id": "way/1046242116",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.350796,
+          46.2285361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1052626632",
+      "properties": {
+        "@id": "way/1052626632",
+        "access": "private",
+        "garden:type": "community",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4074281,
+          46.2357796
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1191905185",
+      "properties": {
+        "@id": "way/1191905185",
+        "leisure": "park",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3517293,
+          46.2316108
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1422795577",
+      "properties": {
+        "@id": "way/1422795577",
+        "leisure": "park",
+        "name": "Jardins de l'Évêché",
+        "operator": "Évêché de Sion",
+        "operator:type": "private_non_profit",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3578272,
+          46.2336278
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1509574673",
+      "properties": {
+        "@id": "way/1509574673",
+        "garden:type": "community",
+        "leisure": "garden",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3683362,
+          46.2286548
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "way/1516685946",
+      "properties": {
+        "@id": "way/1516685946",
+        "addr:full": "Place de la Planta, 1950 Sion",
+        "amenity": "fountain",
+        "name": "Fontaine de la Catherine",
+        "wikidata": "Q139844896",
+        "@geometry": "center"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3577739,
+          46.2332656
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2415163563",
+      "properties": {
+        "@id": "node/2415163563",
+        "amenity": "fountain",
+        "drinking_water": "yes",
+        "lit": "yes",
+        "name": "Fontaine du Lion",
+        "operator": "Commune de Sion",
+        "wikidata": "Q29928164"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603711,
+          46.2343869
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2815489745",
+      "properties": {
+        "@id": "node/2815489745",
+        "amenity": "fountain",
+        "drinking_water": "yes",
+        "name": "Fontaine du Scex"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.362843,
+          46.2322161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2835387535",
+      "properties": {
+        "@id": "node/2835387535",
+        "amenity": "fountain",
+        "name": "Fontaine du Pêcheur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3574095,
+          46.2322246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2838068207",
+      "properties": {
+        "@id": "node/2838068207",
+        "amenity": "drinking_water",
+        "fee": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3659017,
+          46.2342868
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2838068234",
+      "properties": {
+        "@id": "node/2838068234",
+        "amenity": "fountain",
+        "drinking_water": "yes",
+        "fountain": "drinking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3646855,
+          46.2351351
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2873291358",
+      "properties": {
+        "@id": "node/2873291358",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.345798,
+          46.2286708
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2876188858",
+      "properties": {
+        "@id": "node/2876188858",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3491379,
+          46.2283905
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/2965009146",
+      "properties": {
+        "@id": "node/2965009146",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3528525,
+          46.2304841
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3173598712",
+      "properties": {
+        "@id": "node/3173598712",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3603223,
+          46.2312569
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3203136772",
+      "properties": {
+        "@id": "node/3203136772",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3473682,
+          46.2233735
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3689643644",
+      "properties": {
+        "@id": "node/3689643644",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3805163,
+          46.2033372
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3689646631",
+      "properties": {
+        "@id": "node/3689646631",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3711536,
+          46.2023846
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3780540326",
+      "properties": {
+        "@id": "node/3780540326",
+        "amenity": "drinking_water",
+        "bottle": "no",
+        "fee": "no",
+        "wheelchair": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3619616,
+          46.2339127
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/3876257960",
+      "properties": {
+        "@id": "node/3876257960",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3638333,
+          46.231644
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/4450794255",
+      "properties": {
+        "@id": "node/4450794255",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4164188,
+          46.2542161
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5271702977",
+      "properties": {
+        "@id": "node/5271702977",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.395016,
+          46.2386139
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5272685837",
+      "properties": {
+        "@id": "node/5272685837",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4024687,
+          46.2342231
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5272685838",
+      "properties": {
+        "@id": "node/5272685838",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4035263,
+          46.2331349
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5277084332",
+      "properties": {
+        "@id": "node/5277084332",
+        "amenity": "drinking_water",
+        "amenity_1": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4043158,
+          46.2318085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5277084333",
+      "properties": {
+        "@id": "node/5277084333",
+        "amenity": "drinking_water",
+        "amenity_1": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.404285,
+          46.2317606
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5277084334",
+      "properties": {
+        "@id": "node/5277084334",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4055836,
+          46.2333109
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5277641054",
+      "properties": {
+        "@id": "node/5277641054",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4014551,
+          46.2292892
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5291299862",
+      "properties": {
+        "@id": "node/5291299862",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.404302,
+          46.2326121
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5291299863",
+      "properties": {
+        "@id": "node/5291299863",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4047255,
+          46.2325495
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/5584255299",
+      "properties": {
+        "@id": "node/5584255299",
+        "amenity": "drinking_water",
+        "fountain": "drinking"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3612443,
+          46.2326988
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6448460087",
+      "properties": {
+        "@id": "node/6448460087",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3608862,
+          46.2357095
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/6874261486",
+      "properties": {
+        "@id": "node/6874261486",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3600733,
+          46.2336774
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7569924163",
+      "properties": {
+        "@id": "node/7569924163",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3588105,
+          46.2352227
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7660760157",
+      "properties": {
+        "@id": "node/7660760157",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3694295,
+          46.2331831
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7660760158",
+      "properties": {
+        "@id": "node/7660760158",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "fee": "no",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4174417,
+          46.2394722
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7661146743",
+      "properties": {
+        "@id": "node/7661146743",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "drinking_water": "yes",
+        "fountain": "jet_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3604207,
+          46.2352357
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7711152923",
+      "properties": {
+        "@id": "node/7711152923",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "fee": "no",
+        "operator": "Commune",
+        "wheelchair": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3581905,
+          46.2356807
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/7784815165",
+      "properties": {
+        "@id": "node/7784815165",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4020204,
+          46.2295319
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8124772666",
+      "properties": {
+        "@id": "node/8124772666",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3613474,
+          46.2364926
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/8693630616",
+      "properties": {
+        "@id": "node/8693630616",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3504526,
+          46.2302751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9038456620",
+      "properties": {
+        "@id": "node/9038456620",
+        "amenity": "drinking_water",
+        "man_made": "water_tap"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3135588,
+          46.2248612
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/9605361030",
+      "properties": {
+        "@id": "node/9605361030",
+        "amenity": "fountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3361236,
+          46.219591
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12208887505",
+      "properties": {
+        "@id": "node/12208887505",
+        "access": "yes",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "fountain": "bubbler",
+        "survey:date": "2024-09-29"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3503744,
+          46.2303247
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630184921",
+      "properties": {
+        "@id": "node/12630184921",
+        "amenity": "fountain",
+        "drinking_water": "no",
+        "start_date": "1920"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3559886,
+          46.2309402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12630524603",
+      "properties": {
+        "@id": "node/12630524603",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.313506,
+          46.2249482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12817677569",
+      "properties": {
+        "@id": "node/12817677569",
+        "amenity": "fountain",
+        "drinking_water": "yes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.333267,
+          46.2245707
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/12919953575",
+      "properties": {
+        "@id": "node/12919953575",
+        "amenity": "fountain",
+        "name": "Belle ombre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4011092,
+          46.2290858
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13041582391",
+      "properties": {
+        "@id": "node/13041582391",
+        "leisure": "park",
+        "name": "Parc de l'Arbre Musicien",
+        "operator": "Ville de Sion",
+        "operator:type": "public"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3642761,
+          46.2329493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13041582392",
+      "properties": {
+        "@id": "node/13041582392",
+        "amenity": "drinking_water",
+        "wheelchair": "limited"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3671857,
+          46.2316313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13077490835",
+      "properties": {
+        "@id": "node/13077490835",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3618146,
+          46.2291166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/13304807901",
+      "properties": {
+        "@id": "node/13304807901",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.4092805,
+          46.2238822
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14080034514",
+      "properties": {
+        "@id": "node/14080034514",
+        "amenity": "drinking_water",
+        "bottle": "yes",
+        "cold_water": "no",
+        "fee": "no",
+        "fountain": "water_tap",
+        "hot_water": "no",
+        "iced_water": "yes",
+        "opening_hours": "24/7",
+        "room_temperature_water": "no",
+        "seasonal": "no",
+        "warm_water": "no"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3640114,
+          46.2335903
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "node/14107882287",
+      "properties": {
+        "@id": "node/14107882287",
+        "amenity": "drinking_water"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7.3537271,
+          46.2260797
+        ]
+      }
+    }
+  ]
+}
